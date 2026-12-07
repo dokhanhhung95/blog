@@ -424,7 +424,7 @@ mark { background: var(--red); color: #fff; padding: 0 3px; }
 .theme-switch .ts-lbl svg { width: 24px; height: 24px; }
 .theme-switch sakuga-toggle { margin: 0 4px; zoom: 0.8; }
 .theme-switch sakuga-toggle:not(:defined) { display: inline-block; width: 108px; height: 54px; }
-@media (max-width: 767px) { .theme-switch .ts-lbl { display: none; } .theme-switch sakuga-toggle { margin: 0; } }
+@media (max-width: 767px) { .theme-switch { gap: 6px; } .theme-switch .ts-lbl svg { width: 20px; height: 20px; } .theme-switch sakuga-toggle { margin: 0; } }
 
 /* ---------- Chỉnh theo canvas ---------- */
 .quote span:last-child { font-style: italic; }
