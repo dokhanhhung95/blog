@@ -149,7 +149,7 @@ img { max-width: 100%; height: auto; }
 .hero-nav .amp { color: var(--red); }
 .quote { margin: 40px 0 0; display: inline-flex; align-items: center; gap: 12px; padding: 8px 16px; background: var(--ink); color: var(--bg); font-size: 16px; font-weight: 800; line-height: 1.4; }
 .hero .art {
-  flex: 1 1 520px; min-width: 0; position: relative; align-self: stretch; min-height: 520px;
+  flex: 0 1 525px; margin-left: auto; min-width: 0; position: relative; align-self: stretch; min-height: 400px;
 }
 .hero .art svg { position: absolute; left: -35%; top: 50%; width: 170%; height: auto; overflow: visible; transform: translateY(-50%); }
 .hero .art .sfx { position: absolute; right: 18px; top: 14px; font-size: 60px; opacity: 0; transform: rotate(-8deg) scale(.3); transition: opacity .25s, transform .45s cubic-bezier(.3,1.8,.5,1); }
