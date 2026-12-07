@@ -110,6 +110,25 @@
     if (first) showTab(first.value);
   }
 
+  // ---------- Mobile: nút kính lúp mở ô tìm kiếm, nút quay lại ----------
+  document.querySelectorAll('.search-toggle').forEach(function (btn) {
+    var input = document.getElementById(btn.getAttribute('aria-controls'));
+    var form = input && input.closest('form');
+    if (!form) return;
+    btn.addEventListener('click', function () {
+      form.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); input.focus();
+    });
+    input.addEventListener('blur', function () {
+      if (input.value) return;
+      form.classList.remove('open'); btn.setAttribute('aria-expanded', 'false');
+    });
+  });
+  document.querySelectorAll('[data-back]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      try { if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) { e.preventDefault(); history.back(); } } catch (err) {}
+    });
+  });
+
   // ---------- Lưu trữ: lọc chuyên mục ----------
   var chips = document.querySelectorAll('.chip[data-filter]');
   chips.forEach(function (c) {

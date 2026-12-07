@@ -145,12 +145,14 @@ const ICON_SUN = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" st
 const ICON_MOON = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>';
 
 const searchForm = id => `<form class="search" role="search" action="/tim-kiem/" method="get"><label class="sr-only" for="${id}">Tìm kiếm</label>${ICON_SEARCH}<input id="${id}" type="search" name="q" placeholder="Tìm kiếm…" autocomplete="off"></form>`;
+const ICON_BACK = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>';
+const searchToggle = id => `<button type="button" class="search-toggle" aria-label="Mở ô tìm kiếm" aria-controls="${id}" aria-expanded="false">${ICON_SEARCH}</button>`;
 const themeToggle = () => `<div class="theme-switch"><span class="ts-lbl" aria-hidden="true">${ICON_SUN}</span><sakuga-toggle label="Chế độ tối" data-theme-toggle></sakuga-toggle><span class="ts-lbl" aria-hidden="true">${ICON_MOON}</span></div>`;
 
-function header(current) {
+function header(current, { back = false } = {}) {
   const nav = cats.map(c => `<a href="${catUrl(c.slug)}"${current === c.slug ? ' aria-current="page"' : ''}><span class="lbl">${esc(c.name)}</span></a>`).join('');
   return `<header class="site-header">
-  <div class="left"><a class="logo-link" href="/" aria-label="Trang chủ">${logo(30)}</a>${searchForm('q-top')}</div>
+  <div class="left">${back ? `<a class="back-link" href="/" aria-label="Quay lại" data-back>${ICON_BACK}</a>` : ''}<a class="logo-link" href="/" aria-label="Trang chủ">${logo(30)}</a>${searchToggle('q-top')}${searchForm('q-top')}</div>
   <div class="right"><nav class="top-nav" aria-label="Chuyên mục">${nav}</nav>${themeToggle()}</div>
 </header>`;
 }
@@ -239,7 +241,7 @@ function homePage(posts) {
 <g id="art-marks" style="fill: var(--art-mark-soft)"><rect x="77" y="182" width="14" height="14"/><rect x="77" y="414" width="14" height="14"/><rect x="319" y="329.5" width="14" height="14"/><rect x="387" y="236.5" width="14" height="14"/><rect x="146" y="266.5" width="14" height="14"/></g>
 <g id="art-cursor" class="cursor" role="button" tabindex="0" aria-label="Vẽ lại logo" style="pointer-events: all"><title>Vẽ lại</title><rect x="-6" y="-6" width="70" height="40" fill="transparent"/><path d="${CURSOR_PATH}" fill="#D92D20" stroke="#0A0A0A" stroke-width="1.4" stroke-linejoin="round"/><rect x="13" y="13" width="44" height="15" fill="#D92D20" stroke="#0A0A0A" stroke-width="1.4"/><text x="35" y="23.6" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="600" font-family="Be Vietnam Pro, sans-serif">hughdo</text></g></g>
 </svg>`;
-  const body = `<div class="home-bar"><div class="left">${searchForm('q-home')}</div>${themeToggle()}</div>
+  const body = `<div class="home-bar"><div class="left">${searchToggle('q-home')}${searchForm('q-home')}</div>${themeToggle()}</div>
 <main>
 <section class="hero">
   ${logo(230, 'logo-bg')}
@@ -270,8 +272,8 @@ ${rest.length ? `<section class="all-posts wrap" aria-labelledby="by-cat-h">
     const shown = rest.filter(p => p.category === c.slug).slice(0, 3);
     if (!all.length) return '';
     return `<div class="cat-group" data-group="${c.slug}" role="tabpanel">
-      <a class="cg-head" href="${catUrl(c.slug)}"><span class="name">${esc(c.name)}</span>${sfx(c.slug)}<span class="n">${all.length} bài</span></a>
-      ${shown.map((p, i) => `<a class="cg-post${i === shown.length - 1 ? ' last' : ''}" href="${p.url}"><span class="title">${esc(p.title)}</span><span class="date">${fmtDate(p.date)}</span></a>`).join('')}
+      <a class="cg-head" href="${catUrl(c.slug)}"><span class="name">${esc(c.name)}</span> ${sfx(c.slug)} <span class="n">${all.length} bài</span></a>
+      ${shown.map((p, i) => `<a class="cg-post${i === shown.length - 1 ? ' last' : ''}" href="${p.url}"><span class="title">${esc(p.title)}</span> <span class="date">${fmtDate(p.date)}</span></a>`).join('')}
       ${all.length > shown.length + (latest.category === c.slug ? 1 : 0) ? `<a class="cg-more" href="${catUrl(c.slug)}">Xem tất cả ${esc(c.name)} →</a>` : ''}
     </div>`;
   }).join('')}</div>
@@ -287,11 +289,10 @@ function postPage(p, posts) {
   const c = catBySlug[p.category];
   const toc = p.toc.length >= 2 ? `<details class="toc" data-toc><summary><span>Mục lục <span class="n">· ${p.toc.length} mục</span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><ol>${p.toc.map(t => `<li><a href="#${t.id}">${esc(t.text)}</a></li>`).join('')}</ol></details>` : '<aside class="toc" aria-hidden="true"></aside>';
   const body = `<div class="read-progress" aria-hidden="true"><span></span></div>
-${header(p.category)}
+${header(p.category, { back: true })}
 <main>
 <article>
   <header class="post-head wrap">
-    ${sfx(p.category)}
     <p class="eyebrow"><span class="dash"></span><a class="c" href="${catUrl(c.slug)}">${esc(c.name)}</a><time datetime="${p.date}">${fmtDate(p.date)}</time><span>${p.readMin} phút đọc</span>${p.draft ? '<span>Bản nháp</span>' : ''}${p.archived ? '<a href="/luu-tru/">Lưu trữ</a>' : ''}</p>
     <h1>${esc(p.title)}</h1>
   </header>
@@ -311,7 +312,7 @@ ${p.html}
 ${next.length ? `<section class="read-next wrap"><p class="label">Đọc tiếp</p><div class="list">${next.map(x => postRow(x)).join('')}<div class="list-end"></div></div></section>` : ''}
 </main>
 ${footer()}`;
-  return layout({ title: p.title, description: p.excerpt, url: p.url, body, image: p.cover, type: 'article' });
+  return layout({ title: p.title, description: p.excerpt, url: p.url, body, image: p.cover, type: 'article', bodyClass: 'post' });
 }
 
 function categoryPage(c, posts) {
@@ -341,7 +342,6 @@ function archivePage(posts, { title = 'Tất cả bài viết', url = '/tat-ca/'
   const body = `${header('')}
 <main class="wrap">
   <section class="page-head">
-    ${sfx(fx)}
     <h1 class="archive-title">${title}</h1>${lead ? `<p class="archive-lead">${esc(lead)}</p>` : ''}
     <div class="chips" role="group" aria-label="Lọc theo chuyên mục">${chips}</div>
     ${years.map(y => `<div class="year-group" data-year="${y}"><h2>${y}</h2><div class="list">${posts.filter(p => p.date.startsWith(y)).map(p => postRow(p)).join('')}<div class="list-end"></div></div></div>`).join('')}
@@ -355,7 +355,6 @@ function searchPage() {
   const body = `${header('')}
 <main class="wrap">
   <section class="page-head">
-    ${sfx('search')}
     <h1 class="archive-title">Tìm kiếm</h1>
     <form class="big-search" role="search" action="/tim-kiem/" method="get"><label class="sr-only" for="q-big">Tìm kiếm</label><input id="q-big" type="search" name="q" placeholder="Tìm kiếm…" autocomplete="off" autofocus></form>
     <p class="label" id="search-status" aria-live="polite" style="margin-top:24px"></p>

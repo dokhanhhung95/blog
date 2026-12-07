@@ -506,3 +506,27 @@ main { background: inherit; }
 @media (prefers-reduced-motion: reduce) {
   .logo-link, .chip, .prose .share-btn, .search-toggle, .back-link, .btn, .post-row, .feature, .topic, .cat-group, .latest-inner, .search, .search input, .big-search input { transition: none; }
 }
+
+/* ---------- Đồng bộ canvas: header mobile, khẩu hiệu, bài viết ---------- */
+.search-toggle, .back-link { display: none; }
+.search-toggle svg { position: static; }
+@media (max-width: 767px) {
+  .search-toggle, .back-link { display: grid; place-items: center; flex: 0 0 44px; width: 44px; height: 44px; padding: 0; box-sizing: border-box; border: var(--b) solid var(--ink); background: var(--card); color: var(--fg); cursor: pointer; box-shadow: 3px 3px 0 var(--red); }
+  .site-header .search, .home-bar .search { display: none; }
+  .site-header .search.open, .home-bar .search.open { display: block; flex: 1 1 auto; min-width: 0; margin: 0; }
+  .search-toggle[aria-expanded="true"] { display: none; }
+  .site-header { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .site-header .left { display: flex; flex-wrap: nowrap; align-items: center; gap: 12px; flex: 1 1 auto; min-width: 0; }
+  .site-header .right { display: contents; }
+  .site-header .theme-switch { order: 1; margin-left: auto; flex: 0 0 auto; }
+  .site-header .top-nav { order: 2; flex: 1 0 100%; }
+  .site-header .logo-link { display: grid; place-items: center; flex: 0 0 44px; width: 44px; height: 44px; padding: 0; border: 0; background: none; box-shadow: none; }
+  .site-header .logo-link svg { width: 28px; height: 31px; fill: var(--fg); }
+  .site-header .logo-link:hover, .site-header .logo-link:focus-visible { transform: none; box-shadow: none; background: none; }
+  .post .site-header .logo-link, .post .site-header .top-nav { display: none; }
+}
+.hero .quote { padding: 0; background: none; color: var(--fg); box-shadow: none; transform: none; font-style: italic; font-weight: 400; }
+.hero .quote span { font-style: italic; font-weight: 400; color: var(--fg); }
+.hero .art::before { display: none; }
+.post-head h1 { max-width: none; width: 100%; }
+.post-body .toc { box-shadow: 5px 5px 0 var(--red); }
