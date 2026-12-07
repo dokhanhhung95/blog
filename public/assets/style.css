@@ -15,9 +15,9 @@
 }
 :root[data-theme="dark"] {
   --bg: #14120F; --card: #1F1C17; --ink: #F2E8CC; --fg: #F2E8CC;
-  --text: #E4DAC0; --text2: #D8CEB2; --muted: #C9BFA6; --field: #F2E8CC; --soft: #2A2620;
+  --text: #EECBA7; --text2: #D8CEB2; --muted: #C9BFA6; --field: #F2E8CC; --soft: #2A2620;
   --link: #FF7A6E;
-  --art-line: rgba(242,232,204,.14); --art-d: #F2E8CC; --art-mark: #F2E8CC; --block: #2E2A23; --on-block: #E4DAC0; --art-text: #C9BFA6; --art-d-soft: #3A2C24; --art-mark-soft: #DC6E58;
+  --art-line: rgba(242,232,204,.14); --art-d: #F2E8CC; --art-mark: #F2E8CC; --block: #2E2A23; --on-block: #EECBA7; --art-text: #C9BFA6; --art-d-soft: #3A2C24; --art-mark-soft: #DC6E58;
   --logo: #F2E8CC; --logo-bg-op: 0.12; --hover: #3A201C;
   color-scheme: dark;
 }
@@ -459,3 +459,4 @@ sakuga-tabs::part(indicator) { border-radius: 0; }
 sakuga-tabs::part(tab) { flex: 1 1 auto; padding: 10px 8px; font-family: "Be Vietnam Pro", sans-serif; font-size: 14px; color: var(--ink); }
 main { background: inherit; }
 .latest { position: relative; z-index: 2; background: inherit; }
+.site-footer .copy, .site-footer nav a { color: inherit; }
