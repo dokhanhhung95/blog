@@ -277,7 +277,7 @@ ${latest ? `<section class="latest wrap" aria-labelledby="latest-h">
   </div>
 </section>` : ''}
 ${rest.length ? `<section class="all-posts wrap" aria-labelledby="by-cat-h">
-  <div class="section-head"><h2 id="by-cat-h">Theo chuyên mục</h2><a class="text-link" href="/tat-ca/">Tất cả bài viết</a></div>
+  <div class="section-head"><h2 id="by-cat-h"><span class="bc-full">Theo chuyên mục</span><span class="bc-short">Chuyên mục</span></h2><a class="text-link" href="/tat-ca/"><span class="tl-full">Tất cả bài viết</span><span class="tl-short">Tất cả</span></a></div>
   <div class="cat-tabs" role="tablist" aria-label="Chuyên mục" hidden>${cats.filter(c => posts.some(p => p.category === c.slug)).map((c, i) => `<button type="button" role="tab" class="chip" data-tab="${c.slug}" aria-selected="${i === 0}">${esc(c.name)} <span class="n">${posts.filter(p => p.category === c.slug).length}</span></button>`).join('')}</div>
   <div class="cat-groups">${cats.map(c => {
     const all = posts.filter(p => p.category === c.slug);

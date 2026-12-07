@@ -543,3 +543,15 @@ main { background: inherit; }
 /* Chặn vuốt ngang trên điện thoại: logo nền ở hero tràn ra ngoài màn hình */
 .hero { overflow-x: clip; }
 html, body { overflow-x: clip; }
+
+/* Đồng bộ canvas: nhãn ngắn trên mobile, mô tả chuyên mục không khung */
+.bc-short, .tl-short { display: none; }
+@media (max-width: 767px) {
+  .bc-full, .tl-full { display: none; }
+  .bc-short, .tl-short { display: inline; }
+  .cat-head { row-gap: 8px; }
+  .cat-head .big-title { margin-bottom: 8px; }
+  .cat-head .desc { margin-top: 0; }
+}
+.cat-head .desc, .cat-head .desc:hover { border: 0; outline: 0; background: none; box-shadow: none; padding: 0; transform: none; cursor: auto; color: var(--fg); }
+.cat-head .desc .n { padding: 0; background: none; color: var(--muted); font-weight: 800; }
