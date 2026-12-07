@@ -121,6 +121,8 @@ function loadPosts() {
     md.use({ renderer });
     let html = md.parse(body);
     html = html.replace(/<img (?![^>]*loading=)/g, '<img loading="lazy" decoding="async" ');
+    // Mục "Nguồn" / "Nguồn tham khảo" (h2 + danh sách ngay sau) → khối nguồn riêng, danh sách đánh số
+    html = html.replace(/(<h2 id="nguon[^"]*">[\s\S]*?<\/h2>)\s*<(ul|ol)>([\s\S]*?)<\/\2>/, (_, h, tag, items) => `<aside class="sources">${h}<ol>${items}</ol></aside>`);
 
     const text = stripTags(html);
     const words = text.split(' ').filter(Boolean).length;
