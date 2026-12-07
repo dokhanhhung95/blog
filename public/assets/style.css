@@ -215,9 +215,7 @@ img { max-width: 100%; height: auto; }
 .chip .n { font: 500 12px 'JetBrains Mono', ui-monospace, monospace; }
 .chip[aria-pressed="true"], .cat-tabs .chip[aria-selected="true"] { background: var(--ink); color: var(--bg); box-shadow: 4px 4px 0 var(--red); }
 @media (max-width: 767px) {
-  .tabs-on .cat-tabs { display: flex; gap: 10px; overflow-x: auto; margin: 0 calc(-1 * var(--pad)) 12px; padding: 0 var(--pad) 8px; scrollbar-width: none; }
-  .tabs-on .cat-tabs::-webkit-scrollbar { display: none; }
-  .tabs-on .cat-tabs .chip { flex: 0 0 auto; }
+  .tabs-on .cat-tabs { display: block; margin: 12px 0 18px; }
   .tabs-on .cat-group { display: none; }
   .tabs-on .cat-group.on { display: flex; }
   .tabs-on .cg-head { display: none; }
@@ -455,3 +453,7 @@ mark { background: var(--red); color: #fff; padding: 0 3px; }
 .cat-group:hover { transform: translate(-3px, -3px); box-shadow: 8px 8px 0 var(--red); }
 .hero .art svg { overflow: hidden; }
 .site-footer .copy { font-size: 13px; font-style: normal; font-weight: 600; }
+/* Sakuga Tabs: góc vuông, chữ theo font của blog */
+sakuga-tabs::part(tabs) { border-radius: 0; }
+sakuga-tabs::part(indicator) { border-radius: 0; }
+sakuga-tabs::part(tab) { flex: 1 1 auto; padding: 10px 8px; font-family: "Be Vietnam Pro", sans-serif; font-size: 14px; color: var(--ink); }

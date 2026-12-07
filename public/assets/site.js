@@ -98,16 +98,16 @@
   }
 
   // ---------- Trang chủ (mobile): chip chọn chuyên mục ----------
-  var tabs = document.querySelector('.cat-tabs');
+  var tabs = document.querySelector('sakuga-tabs.cat-tabs');
   if (tabs) {
-    var wrapTabs = tabs.parentNode, tabBtns = tabs.querySelectorAll('[data-tab]');
+    var wrapTabs = tabs.parentNode;
     var showTab = function (slug) {
-      tabBtns.forEach(function (b) { b.setAttribute('aria-selected', String(b.dataset.tab === slug)); });
       wrapTabs.querySelectorAll('[data-group]').forEach(function (g) { g.classList.toggle('on', g.dataset.group === slug); });
     };
-    tabBtns.forEach(function (b) { b.addEventListener('click', function () { showTab(b.dataset.tab); }); });
+    tabs.addEventListener('change', function (e) { showTab(e.detail.value); });
     tabs.hidden = false; wrapTabs.classList.add('tabs-on');
-    if (tabBtns[0]) showTab(tabBtns[0].dataset.tab);
+    var first = tabs.querySelector('option');
+    if (first) showTab(first.value);
   }
 
   // ---------- Lưu trữ: lọc chuyên mục ----------
@@ -269,7 +269,7 @@
         FX.puff(c.x + c.w / 2 + 6, c.y + c.h / 2, { n: 3, size: 7, vx: 18, life: 0.5 });
       });
     });
-    document.querySelectorAll('.btn, .share-btn, .cat-tabs [data-tab]').forEach(function (b) {
+    document.querySelectorAll('.btn, .share-btn').forEach(function (b) {
       b.addEventListener('pointerdown', function () { tap(b); });
     });
     document.querySelectorAll('.hero-nav a, .top-nav a').forEach(function (a) {

@@ -195,6 +195,7 @@ function layout({ title, description, url, body, image, type = 'website', bodyCl
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&text=${encodeURIComponent(Object.values(SFX).join(''))}&display=swap">
 <link rel="stylesheet" href="/assets/style.css?v=${BUILD_ID}">
 <script src="/sakuga-vfx/toggle.js?v=${BUILD_ID}" defer></script>
+<script src="/sakuga-vfx/tabs.js?v=${BUILD_ID}" defer></script>
 <script src="/sakuga-vfx/toast.js?v=${BUILD_ID}" defer></script>
 <script src="/assets/site.js?v=${BUILD_ID}" defer></script>
 </head>
@@ -263,7 +264,7 @@ ${latest ? `<section class="latest wrap" aria-labelledby="latest-h">
 </section>` : ''}
 ${rest.length ? `<section class="all-posts wrap" aria-labelledby="by-cat-h">
   <div class="section-head"><h2 id="by-cat-h">Theo chuyên mục</h2><a class="text-link" href="/tat-ca/">Tất cả bài viết</a></div>
-  <div class="cat-tabs" role="tablist" aria-label="Chuyên mục" hidden>${cats.filter(c => posts.some(p => p.category === c.slug)).map((c, i) => `<button type="button" role="tab" class="chip" data-tab="${c.slug}" aria-selected="${i === 0}">${esc(c.name)} <span class="n">${posts.filter(p => p.category === c.slug).length}</span></button>`).join('')}</div>
+  <sakuga-tabs class="cat-tabs" label="Chuyên mục" hidden>${cats.filter(c => posts.some(p => p.category === c.slug)).map(c => `<option value="${c.slug}">${esc(c.name)}</option>`).join('')}</sakuga-tabs>
   <div class="cat-groups">${cats.map(c => {
     const all = posts.filter(p => p.category === c.slug);
     const shown = rest.filter(p => p.category === c.slug).slice(0, 3);
