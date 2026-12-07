@@ -425,8 +425,22 @@ mark { background: var(--red); color: #fff; padding: 0 3px; }
 .theme-switch sakuga-toggle:not(:defined) { display: inline-block; width: 108px; height: 54px; }
 @media (max-width: 767px) { .theme-switch .ts-lbl { display: none; } .theme-switch sakuga-toggle { margin: 0; } }
 
-/* Footer căn giữa, khẩu hiệu nghiêng (theo canvas) */
-.site-footer .inner { justify-content: center; text-align: center; gap: 12px; }
-.site-footer nav { justify-content: center; }
+/* ---------- Chỉnh theo canvas ---------- */
 .quote span:last-child { font-style: italic; }
-@media (max-width: 767px) { .site-footer .inner { align-items: center; } }
+.site-footer .inner { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; text-align: left; gap: 12px 24px; }
+.site-footer nav { justify-content: flex-end; text-align: right; margin-left: auto; }
+@media (max-width: 640px) {
+  .site-footer .inner { flex-direction: column; align-items: flex-start; }
+  .site-footer nav { justify-content: flex-start; text-align: left; margin-left: 0; }
+  /* Bài viết: tag + chữ SFX một dòng, ngày và thời gian đọc ở dòng dưới */
+  .post-head { display: grid; grid-template-columns: auto auto 1fr; align-items: center; column-gap: 14px; }
+  .post-head .eyebrow { display: contents; }
+  .post-head .eyebrow .dash { display: none; }
+  .post-head .sfx { grid-column: 2 / -1; grid-row: 1; justify-self: start; position: static; display: block; width: max-content; max-width: 100%; font-size: 44px; line-height: 1.1; margin: 0; transform: rotate(-4deg); transform-origin: left center; }
+  .post-head .eyebrow .c { grid-column: 1; grid-row: 1; justify-self: start; margin: 0; }
+  .post-head .eyebrow time { grid-column: 1; grid-row: 2; margin: 12px 0 0; }
+  .post-head .eyebrow time + span { grid-column: 2 / -1; grid-row: 2; justify-self: start; margin: 12px 0 0; }
+  .post-head h1 { grid-column: 1 / -1; grid-row: 3; margin-top: 16px; }
+  /* Tất cả bài / Lưu trữ / Tìm kiếm: chữ SFX nằm riêng một dòng trên tiêu đề */
+  .page-head > .sfx { position: static; display: block; width: max-content; max-width: 100%; font-size: 44px; line-height: 1.1; margin: 0 0 8px; transform: rotate(-4deg); transform-origin: left center; }
+}
