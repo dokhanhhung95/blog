@@ -152,9 +152,9 @@ const mobileMenu = current => `<div class="m-menu" id="m-menu" role="dialog" ari
   <button type="button" class="m-scrim" tabindex="-1" aria-label="Đóng menu" data-menu-close></button>
   <div class="m-panel">
     <div class="m-top"><span class="m-title">Menu</span><button type="button" class="m-btn" aria-label="Đóng menu" data-menu-close>${ICON_CLOSE}</button></div>
-    <nav class="m-nav" aria-label="Chuyên mục">${cats.map(c => `<a href="${catUrl(c.slug)}"${current === c.slug ? ' aria-current="page"' : ''}>${esc(c.name)}</a>`).join('')}</nav>
-    <form class="m-search" role="search" action="/tim-kiem/" method="get"><label class="sr-only" for="q-menu">Tìm kiếm</label>${ICON_SEARCH}<input id="q-menu" type="search" name="q" placeholder="Tìm kiếm…" autocomplete="off"></form>
     <div class="m-theme"><span class="m-theme-lbl">Giao diện</span>${themeToggle()}</div>
+    <form class="m-search" role="search" action="/tim-kiem/" method="get"><label class="sr-only" for="q-menu">Tìm kiếm</label>${ICON_SEARCH}<input id="q-menu" type="search" name="q" placeholder="Tìm kiếm…" autocomplete="off"></form>
+    <nav class="m-nav" aria-label="Chuyên mục">${cats.map(c => `<a href="${catUrl(c.slug)}"${current === c.slug ? ' aria-current="page"' : ''}>${esc(c.name)}</a>`).join('')}</nav>
   </div>
 </div>`;
 const themeToggle = () => `<div class="theme-switch"><span class="ts-lbl" aria-hidden="true">${ICON_SUN}</span><sakuga-toggle label="Chế độ tối" data-theme-toggle></sakuga-toggle><span class="ts-lbl" aria-hidden="true">${ICON_MOON}</span></div>`;
