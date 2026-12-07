@@ -1,0 +1,106 @@
+# Trang quản trị nội dung (Sveltia CMS). Đăng nhập bằng tài khoản GitHub.
+# ⚠️ Sửa dòng "repo" thành <tên-tài-khoản-github>/<tên-repo> của anh.
+backend:
+  name: github
+  repo: dokhanhhung95/blog
+  branch: main
+  commit_messages:
+    create: "Thêm bài: {{slug}}"
+    update: "Sửa bài: {{slug}}"
+    delete: "Xoá bài: {{slug}}"
+    uploadMedia: "Tải ảnh: {{path}}"
+
+locale: vi
+site_url: https://hughdo.com
+display_url: https://hughdo.com
+logo_url: /favicon.svg
+
+media_folder: public/images/uploads
+public_folder: /images/uploads
+
+# Ảnh JPG/PNG tải lên được tự nén sang WebP ngay trong trình duyệt trước khi lưu
+media_libraries:
+  default:
+    config:
+      slugify_filename: true
+      transformations:
+        raster_image:
+          format: webp
+          quality: 80
+          width: 1600
+          height: 2400
+
+collections:
+  - name: posts
+    label: Bài viết
+    label_singular: Bài viết
+    folder: content/posts
+    create: true
+    extension: md
+    format: frontmatter
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{title}} · {{category}} · {{date}}"
+    sortable_fields: [date, title, category]
+    view_filters:
+      - { label: Game, field: category, pattern: game }
+      - { label: Football, field: category, pattern: football }
+      - { label: Design, field: category, pattern: design }
+      - { label: More, field: category, pattern: more }
+      - { label: Bản nháp, field: draft, pattern: true }
+      - { label: Lưu trữ, field: archived, pattern: true }
+    fields:
+      - { label: Tiêu đề, name: title, widget: string }
+      - { label: Ngày đăng, name: date, widget: datetime, format: "YYYY-MM-DDTHH:mm", date_format: "DD.MM.YYYY", time_format: "HH:mm", hint: "Giờ đăng dùng để xếp thứ tự các bài cùng ngày." }
+      - label: Chuyên mục
+        name: category
+        widget: select
+        default: game
+        options:
+          - { label: Game, value: game }
+          - { label: Football, value: football }
+          - { label: Design, value: design }
+          - { label: More, value: more }
+      - { label: Thẻ, name: tags, widget: list, required: false, default: [] }
+      - { label: Ảnh bìa, name: cover, widget: image, required: false, hint: "Nên dùng ảnh ngang, rộng tối thiểu 1600px." }
+      - { label: Tóm tắt, name: excerpt, widget: text, required: false, hint: "Bỏ trống thì tự lấy đoạn đầu tiên." }
+      - { label: Bản nháp, name: draft, widget: boolean, default: false, required: false, hint: "Bật lên thì bài chưa hiện trên site." }
+      - { label: Lưu trữ, name: archived, widget: boolean, default: false, required: false, hint: "Bật lên thì bài chuyển vào mục Lưu trữ ở chân trang: ẩn khỏi trang chủ, chuyên mục và Tất cả bài viết, link cũ vẫn mở được." }
+      - { label: Nội dung, name: body, widget: markdown }
+
+  - name: ideas
+    label: Ý tưởng bài viết
+    files:
+      - name: ideas
+        label: Hàng chờ viết tự động
+        file: content/ideas.md
+        format: frontmatter
+        fields:
+          - { label: Nội dung, name: body, widget: markdown, hint: "Thêm chủ đề dưới mục Hàng chờ. Mẫu: - [ ] Tên chủ đề | game  hoặc  - [ ] Series: Tên | more | 3 phần" }
+
+  - name: settings
+    label: Cài đặt site
+    files:
+      - name: site
+        label: Thông tin chung
+        file: content/site.json
+        fields:
+          - { label: Tên site, name: title, widget: string }
+          - { label: Tagline, name: tagline, widget: string }
+          - { label: Câu quote trang chủ, name: quote, widget: string }
+          - { label: Địa chỉ site, name: url, widget: string }
+          - { label: Email, name: email, widget: string }
+          - label: Chuyên mục
+            name: categories
+            widget: list
+            allow_add: false
+            fields:
+              - { label: Mã (không sửa), name: slug, widget: string }
+              - { label: Tên hiển thị, name: name, widget: string }
+              - { label: Mô tả, name: description, widget: text }
+          - label: Trang giới thiệu
+            name: about
+            widget: object
+            fields:
+              - { label: Dòng 1, name: heading_line1, widget: string }
+              - { label: Dòng 2, name: heading_line2, widget: string }
+              - { label: Đoạn giới thiệu, name: intro, widget: text }
