@@ -530,3 +530,7 @@ main { background: inherit; }
 .hero .art::before { display: none; }
 .post-head h1 { max-width: none; width: 100%; }
 .post-body .toc { box-shadow: 5px 5px 0 var(--red); }
+
+/* Chặn vuốt ngang trên điện thoại: logo nền ở hero tràn ra ngoài màn hình */
+.hero { overflow-x: clip; }
+html, body { overflow-x: clip; }
