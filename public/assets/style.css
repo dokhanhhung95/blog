@@ -461,3 +461,4 @@ sakuga-tabs::part(tab) { flex: 1 1 auto; padding: 10px 8px; font-family: "Be Vie
 main { background: inherit; }
 .latest { position: relative; z-index: 2; background: inherit; }
 .site-footer .copy, .site-footer nav a { color: inherit; }
+@media (min-width: 641px) { #search-results .post-row > .cat, #search-results .post-row > .date { align-self: center; } }
