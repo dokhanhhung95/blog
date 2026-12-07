@@ -8,6 +8,9 @@
   --logo: #0A0A0A; --logo-bg-op: 0.08;
   --b: 3px; --sh: 5px 5px 0 var(--ink); --sh-red: 8px 8px 0 var(--red);
   --wrap: 1200px; --pad: 32px;
+  /* Sakuga VFX lấy màu từ các biến --sk-* */
+  --sk-card: var(--card); --sk-ink: var(--ink); --sk-dim: var(--muted); --sk-soft: var(--red); --sk-pri: var(--red); --sk-pri-ink: #FFFFFF;
+  --sk-acc: var(--red); --sk-on-pri: #FFFFFF; --sk-track: var(--soft); --sk-r: 0px; --sk-bw: 3px; --sk-sh: 5px 5px 0 var(--ink);
   color-scheme: light;
 }
 :root[data-theme="dark"] {
@@ -407,3 +410,10 @@ mark { background: var(--red); color: #fff; padding: 0 3px; }
   .nf { padding-top: 24px; }
   .nf .num { font-size: 130px; }
 }
+
+/* ---------- Sakuga VFX ---------- */
+.hd-toast { position: fixed; left: 24px; bottom: 24px; z-index: 60; }
+.hd-toast::part(toast) { font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-weight: 800; }
+.has-sakuga .share-btn.done::after { display: none; }
+.theme-toggle button:active, .chip:active, .btn:active, .share-btn:active { transform: scale(1.12, .82); }
+@media (max-width: 767px) { .hd-toast { left: 16px; bottom: 16px; } }

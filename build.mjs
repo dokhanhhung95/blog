@@ -194,6 +194,7 @@ function layout({ title, description, url, body, image, type = 'website', bodyCl
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800;1,900&family=JetBrains+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&text=${encodeURIComponent(Object.values(SFX).join(''))}&display=swap">
 <link rel="stylesheet" href="/assets/style.css?v=${BUILD_ID}">
+<script src="/sakuga-vfx/toast.js?v=${BUILD_ID}" defer></script>
 <script src="/assets/site.js?v=${BUILD_ID}" defer></script>
 </head>
 <body${bodyClass ? ` class="${bodyClass}"` : ''}>
@@ -246,7 +247,7 @@ function homePage(posts) {
       <nav class="hero-nav" aria-label="Chuyên mục">${nav}<button type="button" class="nav-cursor" aria-label="Chạy lại con trỏ" tabindex="-1">${cursorSvg(18)}<span class="cursor-label">hughdo</span></button></nav>
       <p class="quote"><span class="dash"></span><span>${esc(site.quote)}</span></p>
     </div>
-    <div class="art">${art}${sfx('game')}</div>
+    <div class="art">${art}</div>
   </div>
 </section>
 ${latest ? `<section class="latest wrap" aria-labelledby="latest-h">
@@ -304,6 +305,7 @@ ${p.html}
     </div>
   </div>
 </article>
+<sakuga-toast class="hd-toast" duration="2.2" message="Đã sao chép!"></sakuga-toast>
 ${next.length ? `<section class="read-next wrap"><p class="label">Đọc tiếp</p><div class="list">${next.map(x => postRow(x)).join('')}<div class="list-end"></div></div></section>` : ''}
 </main>
 ${footer()}`;

@@ -36,7 +36,9 @@
       marks.setAttribute('opacity', mo.toFixed(3));
       gH.setAttribute('transform', 'translate(' + (-46 * sp).toFixed(2) + ' ' + (26 * sp).toFixed(2) + ')');
       gD.setAttribute('transform', 'translate(' + (46 * sp).toFixed(2) + ' ' + (-26 * sp).toFixed(2) + ')');
+      var wasDone = art.parentNode.classList.contains('done');
       art.parentNode.classList.toggle('done', sp > 0.4);
+      if (sp > 0.4 && !wasDone && sp < 1 && window.hdImpact) window.hdImpact(art.parentNode);
     }
     function play() {
       cancelAnimationFrame(raf);
@@ -215,5 +217,77 @@
       });
     }, { rootMargin: '0px 0px -70% 0px' });
     Object.keys(byId).forEach(function (id) { var h = document.getElementById(id); if (h) io.observe(h); });
+  }
+  // ---------- Sakuga VFX: hiệu ứng anime cho các thao tác sẵn có ----------
+  var FX = window.SakugaFX;
+  if (FX) {
+    root.classList.add('has-sakuga');
+    var tint = function () {
+      var d = root.dataset.theme === 'dark', P = FX.P;
+      P.fill = d ? '#1F1C17' : '#FFF9E8'; P.shade = d ? '#5A2420' : '#F3B9B2';
+      P.line = d ? '#F2E8CC' : '#0A0A0A'; P.ink = P.line; P.accent = '#D92D20';
+      P.sfx = ['#D92D20', d ? '#F2E8CC' : '#0A0A0A'];
+    };
+    tint();
+    var near = function (el) { return FX.at(el); };
+    // nhấn nhẹ: vệt, cụm khói
+    var tap = function (el, word) {
+      var c = near(el);
+      FX.ticks(c.x + c.w / 2 + 4, c.y - c.h / 2 - 2, { dir: -0.8 });
+      FX.puff(c.x - c.w / 2, c.y + c.h / 2, { n: 4, size: 8, vx: -22, vy: -10, life: 0.6 });
+      if (word) FX.sfx(word, c.x + c.w * 0.15, c.y + (c.y - scrollY < 120 ? c.h / 2 + 38 : -c.h / 2 - 34), { size: 70, rot: -0.12 });
+    };
+    // cú đánh mạnh: nổ, mảnh vỡ, ドン!
+    window.hdImpact = function (el) {
+      var c = near(el);
+      FX.burst(c.x, c.y, { r: Math.min(140, Math.max(c.w, c.h) * 0.45), spikes: 13, life: 0.4 });
+      FX.shards(c.x, c.y, { n: 10, speed: 260 });
+      FX.lines(c.x - c.w / 2, c.y, { n: 8, dir: Math.PI, len: 60, spread: c.h / 3 });
+      FX.sfx('don', c.x + c.w * 0.18, c.y - c.h * 0.32, { size: 150, life: 1.1 });
+    };
+    document.querySelectorAll('[data-theme-set]').forEach(function (b) {
+      b.addEventListener('click', function () { tint(); tap(b, 'kachi'); });
+    });
+    document.querySelectorAll('.chip').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var c = near(b);
+        FX.lines(c.x - c.w / 2 - 4, c.y, { n: 5, dir: Math.PI, len: 34, spread: c.h / 3, life: 0.28 });
+        FX.ticks(c.x + c.w / 2, c.y - c.h / 2, { dir: -0.7 });
+        FX.puff(c.x + c.w / 2 + 6, c.y + c.h / 2, { n: 3, size: 7, vx: 18, life: 0.5 });
+      });
+    });
+    document.querySelectorAll('.btn, .share-btn, .cat-tabs [data-tab]').forEach(function (b) {
+      b.addEventListener('pointerdown', function () { tap(b); });
+    });
+    document.querySelectorAll('.hero-nav a, .top-nav a').forEach(function (a) {
+      a.addEventListener('pointerdown', function () { var c = near(a); FX.ticks(c.x + c.w / 2, c.y - c.h / 2, { dir: -0.6, r: 10 }); });
+    });
+    document.querySelectorAll('.toc a').forEach(function (a) {
+      a.addEventListener('click', function () { var c = near(a); FX.lines(c.x - c.w / 2 - 6, c.y, { n: 4, dir: Math.PI, len: 30, spread: 6, life: 0.25 }); });
+    });
+    // gõ phím: bụi bay lên ở chỗ con trỏ
+    var meter = document.createElement('canvas').getContext('2d');
+    document.querySelectorAll('input[type="search"]').forEach(function (inp) {
+      inp.addEventListener('input', function () {
+        var b = inp.getBoundingClientRect(), cs = getComputedStyle(inp);
+        meter.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily;
+        var w = meter.measureText(inp.value.slice(0, inp.selectionStart == null ? inp.value.length : inp.selectionStart)).width;
+        var x = b.left + scrollX + parseFloat(cs.paddingLeft) + Math.min(w, b.width - parseFloat(cs.paddingLeft) - 12);
+        FX.puff(x, b.top + scrollY + b.height * 0.7, { n: 3, size: 6, vx: FX.rnd(-14, 14), vy: -16, life: 0.5 });
+        if (Math.random() < 0.25) FX.shards(x, b.top + scrollY + b.height * 0.6, { n: 2, size: 3, speed: 120 });
+      });
+    });
+    // sao chép liên kết: toast ズザッ
+    var toast = document.querySelector('sakuga-toast');
+    if (toast) document.querySelectorAll('[data-copy-link]').forEach(function (b) {
+      b.addEventListener('click', function () { setTimeout(function () { toast.show('Đã sao chép!'); }, 60); });
+    });
+    // đọc hết bài: ドン!
+    var barEl = document.querySelector('.read-progress span'), ended = false;
+    if (barEl) addEventListener('scroll', function () {
+      var m = /scaleX\(([\d.]+)\)/.exec(barEl.style.transform || ''), v = m ? +m[1] : 0;
+      if (v >= 0.999 && !ended) { ended = true; var c = FX.at(barEl.parentNode); FX.sfx('don', c.x + c.w / 2 - 110, c.y + 70, { size: 120 }); FX.lines(c.x + c.w / 2 - 20, c.y + 4, { n: 6, dir: Math.PI, len: 80, spread: 2 }); }
+      else if (v < 0.95) ended = false;
+    }, { passive: true });
   }
 })();
