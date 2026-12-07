@@ -4,7 +4,7 @@
   --bg: #F6ECC9; --card: #FFF9E8; --ink: #0A0A0A; --fg: #0A0A0A;
   --text: #1A1712; --text2: #2A2620; --muted: #4A4436; --field: #0A0A0A; --soft: #EFE3B8;
   --red: #D92D20; --link: #B42318; --on-red: #FFFFFF;
-  --art-line: rgba(10,10,10,.14); --art-d: #0A0A0A; --art-h: #D92D20; --art-mark: #0A0A0A; --art-text: #4A4436;
+  --art-line: rgba(10,10,10,.14); --art-d: #0A0A0A; --art-h: #D92D20; --art-mark: #0A0A0A; --art-text: #4A4436; --art-d-soft: #EECBA7; --art-mark-soft: #DC6E58;
   --logo: #0A0A0A; --logo-bg-op: 0.08; --hover: #FBE1DC;
   --b: 3px; --sh: 5px 5px 0 var(--red); --sh-red: 8px 8px 0 var(--red);
   --wrap: 1200px; --pad: 32px;
@@ -17,7 +17,7 @@
   --bg: #14120F; --card: #1F1C17; --ink: #F2E8CC; --fg: #F2E8CC;
   --text: #E4DAC0; --text2: #D8CEB2; --muted: #C9BFA6; --field: #F2E8CC; --soft: #2A2620;
   --link: #FF7A6E;
-  --art-line: rgba(242,232,204,.14); --art-d: #F2E8CC; --art-mark: #F2E8CC; --art-text: #C9BFA6;
+  --art-line: rgba(242,232,204,.14); --art-d: #F2E8CC; --art-mark: #F2E8CC; --art-text: #C9BFA6; --art-d-soft: #3A2C24; --art-mark-soft: #DC6E58;
   --logo: #F2E8CC; --logo-bg-op: 0.12; --hover: #3A201C;
   color-scheme: dark;
 }
@@ -196,6 +196,7 @@ img { max-width: 100%; height: auto; }
 .cg-head .sfx { font-size: 20px; -webkit-text-stroke: 0; color: #F04438; transform: none; margin: 0; flex: 0 0 auto; }
 .cg-head:hover { color: var(--bg); }
 .cg-head:hover .name { color: #F04438; }
+:root[data-theme="dark"] .cg-head, :root[data-theme="dark"] .cg-head:hover { background: #2E2A23; color: var(--text); }
 .cg-post { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; margin: 0 20px; padding: 14px 0; border-bottom: 2px dashed var(--ink); }
 .cg-post:hover { color: var(--red); }
 .cg-post .title { flex: 999 1 240px; min-width: 0; font-size: 17px; font-weight: 800; line-height: 1.4; }
@@ -457,3 +458,5 @@ mark { background: var(--red); color: #fff; padding: 0 3px; }
 sakuga-tabs::part(tabs) { border-radius: 0; }
 sakuga-tabs::part(indicator) { border-radius: 0; }
 sakuga-tabs::part(tab) { flex: 1 1 auto; padding: 10px 8px; font-family: "Be Vietnam Pro", sans-serif; font-size: 14px; color: var(--ink); }
+main { background: inherit; }
+.latest { position: relative; z-index: 2; background: inherit; }
