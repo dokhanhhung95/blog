@@ -110,24 +110,21 @@
     if (tabBtns[0]) showTab(tabBtns[0].dataset.tab);
   }
 
-  // ---------- Mobile: nút kính lúp mở ô tìm kiếm, nút quay lại ----------
-  document.querySelectorAll('.search-toggle').forEach(function (btn) {
-    var input = document.getElementById(btn.getAttribute('aria-controls'));
-    var form = input && input.closest('form');
-    if (!form) return;
-    btn.addEventListener('click', function () {
-      form.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); input.focus();
-    });
-    input.addEventListener('blur', function () {
-      if (input.value) return;
-      form.classList.remove('open'); btn.setAttribute('aria-expanded', 'false');
-    });
-  });
-  document.querySelectorAll('[data-back]').forEach(function (a) {
-    a.addEventListener('click', function (e) {
-      try { if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) { e.preventDefault(); history.back(); } } catch (err) {}
-    });
-  });
+  // ---------- Mobile: nút menu mở bảng điều hướng, tìm kiếm, sáng/tối ----------
+  var mMenu = document.getElementById('m-menu'), mBtn = document.querySelector('.menu-toggle');
+  if (mMenu && mBtn) {
+    var openMenu = function () {
+      mMenu.hidden = false; mMenu.classList.add('open'); mBtn.setAttribute('aria-expanded', 'true'); document.body.classList.add('menu-open');
+      var c = mMenu.querySelector('.m-btn'); if (c) c.focus();
+    };
+    var closeMenu = function () {
+      mMenu.classList.remove('open'); mMenu.hidden = true; mBtn.setAttribute('aria-expanded', 'false'); document.body.classList.remove('menu-open'); mBtn.focus();
+    };
+    mBtn.addEventListener('click', openMenu);
+    mMenu.querySelectorAll('[data-menu-close]').forEach(function (b) { b.addEventListener('click', closeMenu); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && mMenu.classList.contains('open')) closeMenu(); });
+    addEventListener('resize', function () { if (innerWidth > 767 && mMenu.classList.contains('open')) closeMenu(); });
+  }
 
   // ---------- Lưu trữ: lọc chuyên mục ----------
   var chips = document.querySelectorAll('.chip[data-filter]');

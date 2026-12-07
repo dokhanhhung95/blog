@@ -145,16 +145,28 @@ const ICON_SUN = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" st
 const ICON_MOON = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>';
 
 const searchForm = id => `<form class="search" role="search" action="/tim-kiem/" method="get"><label class="sr-only" for="${id}">Tìm kiếm</label>${ICON_SEARCH}<input id="${id}" type="search" name="q" placeholder="Tìm kiếm…" autocomplete="off"></form>`;
-const ICON_BACK = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>';
-const searchToggle = id => `<button type="button" class="search-toggle" aria-label="Mở ô tìm kiếm" aria-controls="${id}" aria-expanded="false">${ICON_SEARCH}</button>`;
+const ICON_MENU = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
+const ICON_CLOSE = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+const menuToggle = () => `<button type="button" class="menu-toggle" aria-label="Mở menu" aria-controls="m-menu" aria-expanded="false">${ICON_MENU}</button>`;
+const mobileMenu = current => `<div class="m-menu" id="m-menu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <button type="button" class="m-scrim" tabindex="-1" aria-label="Đóng menu" data-menu-close></button>
+  <div class="m-panel">
+    <div class="m-top"><span class="m-title">Menu</span><button type="button" class="m-btn" aria-label="Đóng menu" data-menu-close>${ICON_CLOSE}</button></div>
+    <nav class="m-nav" aria-label="Chuyên mục">${cats.map(c => `<a href="${catUrl(c.slug)}"${current === c.slug ? ' aria-current="page"' : ''}>${esc(c.name)}</a>`).join('')}</nav>
+    <form class="m-search" role="search" action="/tim-kiem/" method="get"><label class="sr-only" for="q-menu">Tìm kiếm</label>${ICON_SEARCH}<input id="q-menu" type="search" name="q" placeholder="Tìm kiếm…" autocomplete="off"></form>
+    <div class="m-theme"><span class="m-theme-lbl">Giao diện</span>${themeToggle()}</div>
+  </div>
+</div>`;
 const themeToggle = () => `<div class="theme-switch"><span class="ts-lbl" aria-hidden="true">${ICON_SUN}</span><sakuga-toggle label="Chế độ tối" data-theme-toggle></sakuga-toggle><span class="ts-lbl" aria-hidden="true">${ICON_MOON}</span></div>`;
 
-function header(current, { back = false } = {}) {
+function header(current) {
   const nav = cats.map(c => `<a href="${catUrl(c.slug)}"${current === c.slug ? ' aria-current="page"' : ''}><span class="lbl">${esc(c.name)}</span></a>`).join('');
   return `<header class="site-header">
-  <div class="left">${back ? `<a class="back-link" href="/" aria-label="Quay lại" data-back>${ICON_BACK}</a>` : ''}<a class="logo-link" href="/" aria-label="Trang chủ">${logo(30)}</a>${searchToggle('q-top')}${searchForm('q-top')}</div>
+  <div class="left"><a class="logo-link" href="/" aria-label="Trang chủ">${logo(30)}</a>${searchForm('q-top')}</div>
   <div class="right"><nav class="top-nav" aria-label="Chuyên mục">${nav}</nav>${themeToggle()}</div>
-</header>`;
+  ${menuToggle()}
+</header>
+${mobileMenu(current)}`;
 }
 
 const footer = () => `<footer class="site-footer" data-nosnippet><div class="inner">
@@ -240,7 +252,8 @@ function homePage(posts) {
 <g id="art-marks" style="fill: var(--art-mark-soft)"><rect x="77" y="182" width="14" height="14"/><rect x="77" y="414" width="14" height="14"/><rect x="319" y="329.5" width="14" height="14"/><rect x="387" y="236.5" width="14" height="14"/><rect x="146" y="266.5" width="14" height="14"/></g>
 <g id="art-cursor" class="cursor" role="button" tabindex="0" aria-label="Vẽ lại logo" style="pointer-events: all"><title>Vẽ lại</title><rect x="-6" y="-6" width="70" height="40" fill="transparent"/><path d="${CURSOR_PATH}" fill="#D92D20" stroke="#0A0A0A" stroke-width="1.4" stroke-linejoin="round"/><rect x="13" y="13" width="44" height="15" fill="#D92D20" stroke="#0A0A0A" stroke-width="1.4"/><text x="35" y="23.6" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="600" font-family="Be Vietnam Pro, sans-serif">hughdo</text></g></g>
 </svg>`;
-  const body = `<div class="home-bar"><div class="left">${searchToggle('q-home')}${searchForm('q-home')}</div>${themeToggle()}</div>
+  const body = `<div class="home-bar"><div class="left"><a class="logo-link" href="/" aria-label="Trang chủ">${logo(30)}</a>${searchForm('q-home')}</div>${themeToggle()}${menuToggle()}</div>
+${mobileMenu('')}
 <main>
 <section class="hero">
   ${logo(230, 'logo-bg')}
@@ -288,7 +301,7 @@ function postPage(p, posts) {
   const c = catBySlug[p.category];
   const toc = p.toc.length >= 2 ? `<details class="toc" data-toc><summary><span>Mục lục <span class="n">· ${p.toc.length} mục</span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><ol>${p.toc.map(t => `<li><a href="#${t.id}">${esc(t.text)}</a></li>`).join('')}</ol></details>` : '<aside class="toc" aria-hidden="true"></aside>';
   const body = `<div class="read-progress" aria-hidden="true"><span></span></div>
-${header(p.category, { back: true })}
+${header(p.category)}
 <main>
 <article>
   <header class="post-head wrap">
