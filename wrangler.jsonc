@@ -1,0 +1,11 @@
+// Cấu hình Cloudflare Workers cho blog: chỉ phục vụ file tĩnh trong dist/ (tạo bởi `npm run build`).
+// Tên Worker trên dashboard phải trùng với "name" bên dưới.
+{
+  "name": "blog",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
