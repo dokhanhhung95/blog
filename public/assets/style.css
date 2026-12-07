@@ -16,8 +16,9 @@
 :root[data-theme="dark"] {
   --bg: #14120F; --card: #1F1C17; --ink: #F2E8CC; --fg: #F2E8CC;
   --text: #EECBA7; --text2: #D8CEB2; --muted: #C9BFA6; --field: #F2E8CC; --soft: #2A2620;
-  --link: #FF7A6E;
-  --art-line: rgba(242,232,204,.14); --art-d: #F2E8CC; --art-mark: #F2E8CC; --block: #2E2A23; --on-block: #EECBA7; --art-text: #C9BFA6; --art-d-soft: #3A2C24; --art-mark-soft: #DC6E58;
+  /* Đỏ dịu hơn cho nền tối: bớt bão hoà để không chói, chữ trắng trên nền đỏ vẫn đủ tương phản */
+  --red: #BC4134; --link: #E8836F; --art-h: #BC4134;
+  --art-line: rgba(242,232,204,.14); --art-d: #F2E8CC; --art-mark: #F2E8CC; --block: #2E2A23; --on-block: #EECBA7; --art-text: #C9BFA6; --art-d-soft: #3A2C24; --art-mark-soft: #A9564A;
   --logo: #F2E8CC; --logo-bg-op: 0.12; --hover: #3A201C;
   color-scheme: dark;
 }
@@ -270,7 +271,7 @@ img { max-width: 100%; height: auto; }
 .prose h4 { margin: 32px 0 12px; font-size: 20px; font-weight: 800; line-height: 1.35; }
 .prose strong { font-weight: 800; color: var(--fg); }
 .prose a { color: var(--link); font-weight: 600; box-shadow: inset 0 -2px 0 var(--red); }
-.prose a:hover { color: var(--red); box-shadow: inset 0 -6px 0 rgba(217,45,32,.25); }
+.prose a:hover { color: var(--red); box-shadow: inset 0 -6px 0 color-mix(in srgb, var(--red) 25%, transparent); }
 .prose ul, .prose ol { margin: 0 0 24px; padding-left: 1.2em; }
 .prose li { margin: 0 0 8px; }
 .prose li::marker { color: var(--red); font-weight: 900; }
@@ -318,7 +319,7 @@ img { max-width: 100%; height: auto; }
 .btn { display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 22px; border: var(--b) solid var(--ink); background: var(--card); color: var(--fg); box-shadow: var(--sh); font: 900 16px 'Be Vietnam Pro', sans-serif; cursor: pointer; transition: transform .15s, box-shadow .15s; }
 .btn:hover { color: var(--fg); background: var(--hover); transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--red); }
 .btn.solid { background: var(--red); color: var(--on-red); }
-.btn.solid:hover { color: var(--on-red); background: #B42318; }
+.btn.solid:hover { color: var(--on-red); background: color-mix(in srgb, var(--red) 85%, #000); }
 .read-next { padding-top: 88px; }
 @media (max-width: 767px) {
   .post-head { padding-top: 24px; padding-bottom: 28px; }
