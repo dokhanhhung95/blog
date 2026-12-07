@@ -577,3 +577,22 @@ html, body { overflow-x: clip; }
   .site-footer nav { justify-content: center; text-align: center; margin: 0 auto; }
   .site-footer .copy { align-self: center; }
 }
+
+/* Header bám đỉnh khi cuộn ngược lên (site.js thêm .docked / .show) */
+.site-header.docked, .home-bar.docked {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 70; margin: 0 auto;
+  padding-top: 12px; padding-bottom: 12px;
+  transform: translateY(calc(-100% - 8px)); transition: transform .28s cubic-bezier(.2,.8,.2,1);
+}
+.site-header.docked.show, .home-bar.docked.show { transform: none; }
+/* nền và vạch mực tràn hết chiều ngang dù header có max-width */
+.site-header.docked::before, .home-bar.docked::before {
+  content: ''; position: absolute; z-index: -1; top: 0; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%);
+  background: var(--bg); border-bottom: var(--b) solid var(--ink); box-shadow: 0 4px 0 var(--red);
+}
+.home-bar.docked .logo-link { display: inline-flex; }
+.site-header.docked .top-nav { gap: 22px; }
+html.hdr-show .post-body .toc { top: calc(var(--hh, 80px) + 16px); transition: top .28s; }
+@media (max-width: 767px) {
+  .site-header.docked, .home-bar.docked { padding-top: 10px; padding-bottom: 10px; }
+}

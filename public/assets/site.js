@@ -126,6 +126,45 @@
     addEventListener('resize', function () { if (innerWidth > 767 && mMenu.classList.contains('open')) closeMenu(); });
   }
 
+  // ---------- Header bám đỉnh: cuộn xuống (vuốt lên) thì ẩn, cuộn ngược lên (vuốt xuống) thì hiện ----------
+  (function () { // phạm vi riêng: tránh trùng tên biến với phần thanh tiến độ đọc bên dưới
+  var hdr = document.querySelector('.site-header, .home-bar');
+  if (!hdr) return;
+  {
+    var root = document.documentElement;
+    var ph = document.createElement('div'); ph.className = 'hdr-ph'; ph.setAttribute('aria-hidden', 'true');
+    hdr.parentNode.insertBefore(ph, hdr);
+    var lastY = scrollY, docked = false, shown = false, ticking = false, TH = 8;
+    var setShown = function (v) {
+      if (shown === v) return; shown = v;
+      hdr.classList.toggle('show', v); root.classList.toggle('hdr-show', v);
+      if (v) root.style.setProperty('--hh', hdr.offsetHeight + 'px');
+    };
+    var dock = function () {
+      ph.style.height = hdr.offsetHeight + 'px';
+      hdr.style.transition = 'none'; hdr.classList.add('docked'); void hdr.offsetWidth; hdr.style.transition = '';
+      docked = true;
+    };
+    var undock = function () {
+      hdr.style.transition = 'none'; hdr.classList.remove('docked', 'show'); void hdr.offsetWidth; hdr.style.transition = '';
+      ph.style.height = ''; docked = false; shown = false; root.classList.remove('hdr-show');
+    };
+    var update = function () {
+      ticking = false;
+      if (document.body.classList.contains('menu-open')) return;
+      var y = Math.max(0, scrollY), top = ph.offsetTop;
+      if (docked && y <= top) undock();
+      else if (!docked && y > top + hdr.offsetHeight + 40) dock();
+      var dy = y - lastY;
+      if (Math.abs(dy) < TH) return;
+      if (docked) setShown(dy < 0);
+      lastY = y;
+    };
+    addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    hdr.addEventListener('focusin', function () { if (docked) setShown(true); });
+  }
+  })();
+
   // ---------- Lưu trữ: lọc chuyên mục ----------
   var chips = document.querySelectorAll('.chip[data-filter]');
   chips.forEach(function (c) {
