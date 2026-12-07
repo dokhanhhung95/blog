@@ -453,3 +453,5 @@ mark { background: var(--red); color: #fff; padding: 0 3px; }
 .search input:focus { outline: none; background: var(--hover); }
 .cat-group { transition: transform .2s, box-shadow .2s; }
 .cat-group:hover { transform: translate(-3px, -3px); box-shadow: 8px 8px 0 var(--red); }
+.hero .art svg { overflow: hidden; }
+.site-footer .copy { font-size: 13px; font-style: normal; font-weight: 600; }
