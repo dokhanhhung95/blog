@@ -225,7 +225,8 @@ img { max-width: 100%; height: auto; }
   background: var(--card); color: var(--fg); box-shadow: 3px 3px 0 var(--red); font: 800 15px 'Be Vietnam Pro', sans-serif; cursor: pointer;
 }
 .chip .n { font: 500 12px 'JetBrains Mono', ui-monospace, monospace; }
-.chip[aria-pressed="true"], .cat-tabs .chip[aria-selected="true"] { background: var(--block); color: var(--on-block); box-shadow: 4px 4px 0 var(--red); }
+/* Chip đang chọn: đảo màu mực/nền – sáng thì nền đen chữ kem, tối thì nền kem chữ đen, luôn nổi hơn chip thường */
+.chip[aria-pressed="true"], .cat-tabs .chip[aria-selected="true"] { background: var(--ink); color: var(--bg); box-shadow: 4px 4px 0 var(--red); }
 @media (max-width: 767px) {
   .tabs-on .cat-tabs { display: flex; gap: 10px; overflow-x: auto; margin: 0 calc(-1 * var(--pad)) 12px; padding: 0 var(--pad) 8px; scrollbar-width: none; }
   .tabs-on .cat-tabs::-webkit-scrollbar { display: none; }
@@ -465,7 +466,7 @@ mark { background: var(--red); color: #fff; padding: 0 3px; }
 
 /* Hover cho chip, cụm chuyên mục, khung mục lục: nền đỏ nhạt, bóng đỏ xa hơn */
 .chip:hover { background: var(--hover); transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--red); }
-.chip[aria-pressed="true"]:hover, .cat-tabs .chip[aria-selected="true"]:hover { background: var(--block); }
+.chip[aria-pressed="true"]:hover, .cat-tabs .chip[aria-selected="true"]:hover { background: var(--ink); color: var(--bg); }
 .search input:focus { outline: none; background: var(--hover); }
 .cat-group { transition: transform .2s, box-shadow .2s; }
 .cat-group:hover { transform: translate(-3px, -3px); box-shadow: 8px 8px 0 var(--red); }
