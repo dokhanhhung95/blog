@@ -94,7 +94,7 @@ img { max-width: 100%; height: auto; }
   .site-header { padding: 16px var(--pad) 4px; display: grid; grid-template-columns: 1fr auto; gap: 12px; }
   .site-header .left, .site-header .right { display: contents; }
   .site-header .logo-link { grid-column: 1; grid-row: 1; width: 48px; height: 48px; }
-  .site-header .theme-toggle { grid-column: 2; grid-row: 1; }
+  .site-header .theme-toggle, .site-header .theme-switch { grid-column: 2; grid-row: 1; }
   .site-header .search { grid-column: 1 / -1; grid-row: 2; flex: none; min-width: 0; }
   .site-header .top-nav { grid-column: 1 / -1; grid-row: 3; flex-wrap: nowrap; overflow-x: auto; gap: 22px; }
   .top-nav a { flex: 0 0 auto; }
@@ -417,3 +417,10 @@ mark { background: var(--red); color: #fff; padding: 0 3px; }
 .has-sakuga .share-btn.done::after { display: none; }
 .theme-toggle button:active, .chip:active, .btn:active, .share-btn:active { transform: scale(1.12, .82); }
 @media (max-width: 767px) { .hd-toast { left: 16px; bottom: 16px; } }
+
+/* Công tắc sáng / tối của Sakuga (hình vẽ to hơn nút, phần bọt nước bay lên phía trên) */
+.theme-switch { display: inline-flex; align-items: center; gap: 2px; color: var(--fg); }
+.theme-switch .ts-lbl { display: inline-flex; color: var(--muted); }
+.theme-switch sakuga-toggle { margin: 0 4px; }
+.theme-switch sakuga-toggle:not(:defined) { display: inline-block; width: 108px; height: 54px; }
+@media (max-width: 767px) { .theme-switch .ts-lbl { display: none; } .theme-switch sakuga-toggle { margin: 0; } }

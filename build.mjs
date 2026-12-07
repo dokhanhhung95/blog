@@ -145,7 +145,7 @@ const ICON_SUN = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" st
 const ICON_MOON = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>';
 
 const searchForm = id => `<form class="search" role="search" action="/tim-kiem/" method="get"><label class="sr-only" for="${id}">Tìm kiếm</label>${ICON_SEARCH}<input id="${id}" type="search" name="q" placeholder="Tìm kiếm…" autocomplete="off"></form>`;
-const themeToggle = () => `<div class="theme-toggle" role="group" aria-label="Giao diện"><button type="button" data-theme-set="light" aria-pressed="true" aria-label="Giao diện sáng">${ICON_SUN}<span>Sáng</span></button><button type="button" data-theme-set="dark" aria-pressed="false" aria-label="Giao diện tối">${ICON_MOON}<span>Tối</span></button></div>`;
+const themeToggle = () => `<div class="theme-switch"><span class="ts-lbl" aria-hidden="true">${ICON_SUN}</span><sakuga-toggle label="Chế độ tối" data-theme-toggle></sakuga-toggle><span class="ts-lbl" aria-hidden="true">${ICON_MOON}</span></div>`;
 
 function header(current) {
   const nav = cats.map(c => `<a href="${catUrl(c.slug)}"${current === c.slug ? ' aria-current="page"' : ''}><span class="lbl">${esc(c.name)}</span></a>`).join('');
@@ -194,6 +194,7 @@ function layout({ title, description, url, body, image, type = 'website', bodyCl
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800;1,900&family=JetBrains+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&text=${encodeURIComponent(Object.values(SFX).join(''))}&display=swap">
 <link rel="stylesheet" href="/assets/style.css?v=${BUILD_ID}">
+<script src="/sakuga-vfx/toggle.js?v=${BUILD_ID}" defer></script>
 <script src="/sakuga-vfx/toast.js?v=${BUILD_ID}" defer></script>
 <script src="/assets/site.js?v=${BUILD_ID}" defer></script>
 </head>

@@ -16,6 +16,18 @@
     });
   });
   syncToggles();
+  // Công tắc Sakuga: bật = tối
+  var themeSw = document.querySelectorAll('sakuga-toggle[data-theme-toggle]');
+  function syncSw() { themeSw.forEach(function (t) { t.toggleAttribute('checked', root.dataset.theme === 'dark'); }); }
+  themeSw.forEach(function (t) {
+    t.addEventListener('change', function () {
+      root.dataset.theme = t.hasAttribute('checked') ? 'dark' : 'light';
+      try { localStorage.setItem('hd-theme', root.dataset.theme); } catch (e) {}
+      syncSw(); syncToggles();
+      if (window.hdTint) window.hdTint();
+    });
+  });
+  syncSw();
 
   // ---------- Trang chủ (desktop): con trỏ vẽ chữ H ----------
   var art = document.getElementById('art');
@@ -229,6 +241,7 @@
       P.sfx = ['#D92D20', d ? '#F2E8CC' : '#0A0A0A'];
     };
     tint();
+    window.hdTint = tint;
     var near = function (el) { return FX.at(el); };
     // nhấn nhẹ: vệt, cụm khói
     var tap = function (el, word) {
