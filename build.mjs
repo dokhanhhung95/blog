@@ -238,7 +238,7 @@ function homePage(posts) {
 <g id="art-marks" style="fill: var(--art-mark)"><rect x="77" y="182" width="14" height="14"/><rect x="77" y="414" width="14" height="14"/><rect x="319" y="329.5" width="14" height="14"/><rect x="387" y="236.5" width="14" height="14"/><rect x="146" y="266.5" width="14" height="14"/></g>
 <g id="art-cursor" class="cursor" role="button" tabindex="0" aria-label="Vẽ lại logo" style="pointer-events: all"><title>Vẽ lại</title><rect x="-6" y="-6" width="70" height="40" fill="transparent"/><path d="${CURSOR_PATH}" fill="#D92D20" stroke="#0A0A0A" stroke-width="1.4" stroke-linejoin="round"/><rect x="13" y="13" width="44" height="15" fill="#D92D20" stroke="#0A0A0A" stroke-width="1.4"/><text x="35" y="23.6" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="600" font-family="Be Vietnam Pro, sans-serif">hughdo</text></g></g>
 </svg>`;
-  const body = `<div class="home-bar">${searchForm('q-home')}${themeToggle()}</div>
+  const body = `<div class="home-bar"><div class="left"><a class="logo-link" href="/" aria-label="Trang chủ">${logo(30)}</a>${searchForm('q-home')}</div>${themeToggle()}</div>
 <main>
 <section class="hero">
   ${logo(230, 'logo-bg')}

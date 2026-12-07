@@ -135,7 +135,7 @@ img { max-width: 100%; height: auto; }
 
 /* ---------- Trang chủ ---------- */
 .home-bar { width: 100%; max-width: calc(var(--wrap) + 2 * var(--pad)); margin: 0 auto; padding: 24px var(--pad) 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
-.home-bar .search { margin-right: auto; }
+.home-bar .left { flex: 1 1 auto; min-width: 0; display: flex; align-items: center; gap: 16px; }
 .hero { position: relative; }
 .hero .wrap { padding-top: 40px; padding-bottom: 72px; display: flex; flex-wrap: wrap; align-items: center; gap: 40px 56px; }
 .hero .text { flex: 999 1 520px; min-width: 0; position: relative; z-index: 1; }
@@ -163,6 +163,7 @@ img { max-width: 100%; height: auto; }
 @media (max-width: 767px) {
   .home-bar { padding-top: 16px; }
   .home-bar .search { flex: 1 1 auto; min-width: 0; }
+  .home-bar .logo-link { width: 48px; height: 48px; }
   .hero .wrap { padding-top: 32px; padding-bottom: 40px; display: block; }
   .hero .art { display: none; }
   .hero .logo-bg { display: block; position: absolute; right: -28px; top: 50%; width: 230px; height: 252px; transform: translateY(-50%); fill: var(--logo); opacity: var(--logo-bg-op); }
