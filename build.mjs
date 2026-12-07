@@ -272,8 +272,9 @@ ${latest ? `<section class="latest wrap" aria-labelledby="latest-h">
   <p class="label">Mới nhất</p>
   <div class="latest-inner">
     <div class="head">
+      <div class="meta"><span>${esc(catBySlug[latest.category].name)}</span><span>${fmtDate(latest.date)}</span><span>${latest.readMin} phút đọc</span></div>
       <h2 id="latest-h"><a href="${latest.url}">${esc(latest.title)}</a></h2>
-      <div class="side"><p>${esc(latest.excerpt)}</p><div class="meta"><span>${esc(catBySlug[latest.category].name)}</span><span>${fmtDate(latest.date)}</span><span>${latest.readMin} phút đọc</span></div></div>
+      <div class="side"><p>${esc(latest.excerpt)}</p></div>
     </div>
     ${latest.cover ? `<a class="cover" href="${latest.url}" tabindex="-1" aria-hidden="true">${coverImg(latest.cover, '')}</a>` : ''}
   </div>
