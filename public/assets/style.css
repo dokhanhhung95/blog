@@ -39,7 +39,7 @@ img { max-width: 100%; height: auto; }
 [hidden] { display: none !important; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 :focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
-.tone, .hero .art::before, .about-hero .logo-side::before, .nf .logo-side::before {
+.tone, .about-hero .logo-side::before, .nf .logo-side::before {
   background-image: radial-gradient(var(--ink) 1.1px, transparent 1.3px); background-size: 7px 7px;
 }
 .sfx {
@@ -137,8 +137,8 @@ img { max-width: 100%; height: auto; }
 .home-bar { width: 100%; max-width: calc(var(--wrap) + 2 * var(--pad)); margin: 0 auto; padding: 24px var(--pad) 0; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
 .home-bar .left { flex: 1 1 auto; min-width: 0; display: flex; align-items: center; gap: 16px; }
 .hero { position: relative; }
-.hero .wrap { padding-top: 40px; padding-bottom: 72px; display: flex; flex-wrap: wrap; align-items: center; gap: 40px 56px; }
-.hero .text { flex: 999 1 520px; min-width: 0; position: relative; z-index: 1; }
+.hero .wrap { padding-top: 40px; padding-bottom: 72px; display: flex; flex-wrap: wrap; align-items: center; gap: 24px 32px; }
+.hero .text { flex: 0 1 auto; min-width: 0; position: relative; z-index: 1; }
 .hero-nav { display: flex; flex-direction: column; align-items: flex-start; gap: 0; }
 .hero-nav a {
   font-size: clamp(56px, 7.6vw, 112px); font-weight: 900; font-style: italic; line-height: 1; letter-spacing: -0.045em;
@@ -149,10 +149,8 @@ img { max-width: 100%; height: auto; }
 .hero-nav .amp { color: var(--red); }
 .quote { margin: 40px 0 0; display: inline-flex; align-items: center; gap: 12px; padding: 8px 16px; background: var(--ink); color: var(--bg); font-size: 16px; font-weight: 800; line-height: 1.4; }
 .hero .art {
-  flex: 1 1 340px; min-width: 0; position: relative; align-self: stretch; min-height: 400px;
-  background: var(--card); border: var(--b) solid var(--ink); box-shadow: var(--sh-red); overflow: hidden;
+  flex: 1 1 520px; min-width: 0; position: relative; align-self: stretch; min-height: 520px;
 }
-.hero .art::before { content: ''; position: absolute; inset: 0; opacity: .12; }
 .hero .art svg { position: absolute; left: -35%; top: 50%; width: 170%; height: auto; overflow: visible; transform: translateY(-50%); }
 .hero .art .sfx { position: absolute; right: 18px; top: 14px; font-size: 60px; opacity: 0; transform: rotate(-8deg) scale(.3); transition: opacity .25s, transform .45s cubic-bezier(.3,1.8,.5,1); }
 .hero .art.done .sfx { opacity: 1; transform: rotate(-8deg) scale(1); }
