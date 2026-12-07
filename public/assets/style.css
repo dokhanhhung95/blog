@@ -462,3 +462,47 @@ main { background: inherit; }
 .latest { position: relative; z-index: 2; background: inherit; }
 .site-footer .copy, .site-footer nav a { color: inherit; }
 @media (min-width: 641px) { #search-results .post-row > .cat, #search-results .post-row > .date { align-self: center; } }
+
+/* ---------- Hover / focus thống nhất: nổi khối lên ----------
+   Mọi khối có viền + bóng đỏ: rê chuột hoặc focus thì dịch lên trái 3px, bóng dài thêm 3px.
+   Khối bấm được (thẻ, hàng bài, nút) thêm nền đỏ nhạt; ô nhập liệu giữ nền thẻ. */
+.logo-link, .chip, .prose .share-btn, .search-toggle, .back-link, .btn, .post-row, .feature, .topic, .cat-group, .latest-inner, .search, .search input, .big-search input {
+  transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease;
+}
+/* bóng gốc 3px → 6px */
+.logo-link:hover, .logo-link:focus-visible, .chip:hover, .chip:focus-visible,
+.prose .share-btn:hover, .prose .share-btn:focus-visible,
+.search-toggle:hover, .search-toggle:focus-visible, .back-link:hover, .back-link:focus-visible {
+  transform: translate(-3px, -3px); box-shadow: 6px 6px 0 var(--red); outline: none;
+}
+.search:hover, .search:focus-within { transform: translate(-3px, -3px); }
+.search:hover input, .search:focus-within input { box-shadow: 6px 6px 0 var(--red); }
+.search input:focus { outline: none; background: var(--card); }
+/* bóng gốc 5px → 8px */
+.btn:hover, .btn:focus-visible, .post-row:hover, .post-row:focus-visible, .topic:hover, .topic:focus-visible,
+.cat-group:hover, .cat-group:focus-within {
+  transform: translate(-3px, -3px); box-shadow: 8px 8px 0 var(--red); outline: none;
+}
+/* bóng gốc 8px → 11px */
+.feature:hover, .feature:focus-visible, .latest-inner:hover, .latest-inner:focus-within,
+.big-search input:hover, .big-search input:focus {
+  transform: translate(-3px, -3px); box-shadow: 11px 11px 0 var(--red); outline: none;
+}
+.big-search input:focus { background: var(--card); }
+/* nền đỏ nhạt cho khối bấm được */
+.logo-link:hover, .logo-link:focus-visible, .search-toggle:hover, .search-toggle:focus-visible, .back-link:hover, .back-link:focus-visible,
+.btn:not(.solid):hover, .btn:not(.solid):focus-visible, .post-row:hover, .post-row:focus-visible, .topic:hover, .topic:focus-visible,
+.feature:hover, .feature:focus-visible, .latest-inner:hover, .latest-inner:focus-within { background: var(--hover); }
+.chip:not([aria-pressed="true"]):hover, .chip:not([aria-pressed="true"]):focus-visible { background: var(--hover); }
+.cat-group .cg-post:focus-visible { outline: none; color: var(--red); }
+/* Khối "Mới nhất": rê vào đâu cũng bấm được */
+.latest-inner { position: relative; cursor: pointer; }
+.latest-inner h2 a::after { content: ""; position: absolute; inset: 0; z-index: 3; }
+.latest-inner h2 a:focus-visible { outline: none; }
+@media (max-width: 767px) {
+  .btn:hover, .btn:focus-visible, .post-row:hover, .post-row:focus-visible, .topic:hover, .topic:focus-visible, .cat-group:hover, .cat-group:focus-within { box-shadow: 7px 7px 0 var(--red); }
+  .feature:hover, .feature:focus-visible, .latest-inner:hover, .latest-inner:focus-within, .big-search input:hover, .big-search input:focus { box-shadow: 9px 9px 0 var(--red); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .logo-link, .chip, .prose .share-btn, .search-toggle, .back-link, .btn, .post-row, .feature, .topic, .cat-group, .latest-inner, .search, .search input, .big-search input { transition: none; }
+}
