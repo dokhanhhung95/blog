@@ -421,6 +421,12 @@ mark { background: var(--red); color: #fff; padding: 0 3px; }
 .theme-switch { display: inline-flex; align-items: center; gap: 2px; color: var(--fg); }
 .theme-switch .ts-lbl { display: inline-flex; color: var(--fg); }
 .theme-switch .ts-lbl svg { width: 24px; height: 24px; }
-.theme-switch sakuga-toggle { margin: 0 4px; }
+.theme-switch sakuga-toggle { margin: 0 4px; zoom: 0.8; }
 .theme-switch sakuga-toggle:not(:defined) { display: inline-block; width: 108px; height: 54px; }
 @media (max-width: 767px) { .theme-switch .ts-lbl { display: none; } .theme-switch sakuga-toggle { margin: 0; } }
+
+/* Footer căn giữa, khẩu hiệu nghiêng (theo canvas) */
+.site-footer .inner { justify-content: center; text-align: center; gap: 12px; }
+.site-footer nav { justify-content: center; }
+.quote span:last-child { font-style: italic; }
+@media (max-width: 767px) { .site-footer .inner { align-items: center; } }
