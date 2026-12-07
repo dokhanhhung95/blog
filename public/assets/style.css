@@ -112,12 +112,12 @@ img { max-width: 100%; height: auto; }
 .site-footer a:hover { color: var(--red); }
 @media (max-width: 767px) {
   .site-footer { margin-top: 64px; }
-  /* Footer mobile: 4 link chia 2 cột, email một dòng riêng, bản quyền cuối cùng */
-  .site-footer .inner { flex-direction: column; align-items: stretch; gap: 4px; padding-top: 24px; padding-bottom: 24px; }
-  .site-footer nav { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
-  .site-footer nav a { min-height: 40px; font-size: 15px; overflow-wrap: anywhere; }
-  .site-footer nav a[href^="mailto:"] { display: flex; grid-column: 1 / -1; margin-top: 4px; padding-top: 8px; border-top: 1px solid rgba(246,236,201,.2); }
-  .site-footer .copy { order: 2; padding-top: 8px; font-size: 14px; font-weight: 600; font-style: normal; opacity: .7; }
+  /* Footer mobile: 4 link chia 2 cột, email một dòng riêng, bản quyền cuối cùng – tất cả căn giữa */
+  .site-footer .inner { flex-direction: column; align-items: center; gap: 4px; padding-top: 28px; padding-bottom: 28px; text-align: center; }
+  .site-footer nav { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; width: 100%; max-width: 360px; }
+  .site-footer nav a { justify-content: center; min-height: 44px; font-size: 15px; overflow-wrap: anywhere; }
+  .site-footer nav a[href^="mailto:"] { display: flex; grid-column: 1 / -1; margin-top: 8px; padding-top: 12px; border-top: 1px solid rgba(246,236,201,.2); }
+  .site-footer .copy { order: 2; padding-top: 12px; font-size: 14px; font-weight: 600; font-style: normal; opacity: .7; }
 }
 
 /* ---------- Danh sách bài ---------- */
@@ -450,8 +450,6 @@ mark { background: var(--red); color: #fff; padding: 0 3px; }
 .site-footer .inner { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; text-align: left; gap: 12px 24px; }
 .site-footer nav { justify-content: flex-end; text-align: right; margin-left: auto; }
 @media (max-width: 640px) {
-  .site-footer .inner { flex-direction: column; align-items: flex-start; }
-  .site-footer nav { justify-content: flex-start; text-align: left; margin-left: 0; }
   /* Bài viết: tag chuyên mục, ngày và thời gian đọc nằm chung một dòng */
   .post-head .eyebrow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-bottom: 16px; }
   .post-head .eyebrow .c { padding: 2px 10px; font-size: 13px; }
@@ -567,3 +565,10 @@ html, body { overflow-x: clip; }
 }
 .cat-head .desc, .cat-head .desc:hover { border: 0; outline: 0; background: none; box-shadow: none; padding: 0; transform: none; cursor: auto; color: var(--fg); }
 .cat-head .desc .n { padding: 0; background: none; color: var(--muted); font-weight: 800; }
+
+/* Footer mobile căn giữa – đặt cuối file để thắng các quy tắc footer chung phía trên */
+@media (max-width: 767px) {
+  .site-footer .inner { flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 4px; }
+  .site-footer nav { justify-content: center; text-align: center; margin: 0 auto; }
+  .site-footer .copy { align-self: center; }
+}
