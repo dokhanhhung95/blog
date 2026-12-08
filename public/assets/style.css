@@ -138,7 +138,7 @@ img { max-width: 100%; height: auto; }
 @media (max-width: 767px) {
   .post-row { padding: 16px 18px; column-gap: 14px; }
   .post-row .title { font-size: 17px; line-height: 1.35; }
-  .post-row .ex { font-size: 14px; }
+  .post-row .ex { font-size: 14px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
   .post-row .cat, .post-row .date { flex: 0 0 auto; text-align: left; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
