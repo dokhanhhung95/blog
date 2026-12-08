@@ -5,7 +5,7 @@
   --text: #1A1712; --text2: #2A2620; --muted: #4A4436; --field: #0A0A0A; --soft: #EFE3B8;
   --red: #D92D20; --link: #B42318; --on-red: #FFFFFF;
   --art-line: rgba(10,10,10,.14); --art-d: #0A0A0A; --art-h: #D92D20; --art-mark: #0A0A0A; --block: #0A0A0A; --on-block: #F6ECC9; --art-text: #4A4436; --art-d-soft: #EECBA7; --art-mark-soft: #DC6E58;
-  --logo: #0A0A0A; --logo-bg-op: 0.08; --hover: #FBE1DC;
+  --logo: #0A0A0A; --logo-bg-op: 0.08; --hover: #F2E3B3;
   --b: 3px; --sh: 5px 5px 0 var(--red); --sh-red: 8px 8px 0 var(--red);
   --wrap: 1200px; --pad: 32px;
   /* Sakuga VFX lấy màu từ các biến --sk-* */
@@ -19,7 +19,7 @@
   /* Đỏ dịu hơn cho nền tối: bớt bão hoà để không chói, chữ trắng trên nền đỏ vẫn đủ tương phản */
   --red: #BC4134; --link: #E8836F; --art-h: #BC4134;
   --art-line: rgba(242,232,204,.14); --art-d: #F2E8CC; --art-mark: #F2E8CC; --block: #2E2A23; --on-block: #EECBA7; --art-text: #C9BFA6; --art-d-soft: #3A2C24; --art-mark-soft: #A9564A;
-  --logo: #F2E8CC; --logo-bg-op: 0.12; --hover: #3A201C;
+  --logo: #F2E8CC; --logo-bg-op: 0.12; --hover: #3A2F17;
   color-scheme: dark;
 }
 @media (max-width: 767px) { :root { --pad: 18px; --sh: 4px 4px 0 var(--red); --sh-red: 6px 6px 0 var(--red); } }
