@@ -197,7 +197,7 @@ function layout({ title, description, url, body, image, type = 'website', bodyCl
 <meta property="og:image" content="${esc(img)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#FFF9E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#F6ECC9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14120F" media="(prefers-color-scheme: dark)">
 <script>try{var t=localStorage.getItem('hd-theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="icon" href="/favicon.ico" sizes="32x32">

@@ -1,11 +1,11 @@
 /* Hugh Do – giao diện manga (Sakuga). Mực đen, đỏ #D92D20, nền giấy vàng.
    Mọi màu lấy từ biến, đổi theme bằng data-theme trên <html>. */
 :root {
-  --bg: #FFF9E8; --card: #FFFFFF; --ink: #0A0A0A; --fg: #0A0A0A;
+  --bg: #F6ECC9; --card: #FFF9E8; --ink: #0A0A0A; --fg: #0A0A0A;
   --text: #1A1712; --text2: #2A2620; --muted: #4A4436; --field: #0A0A0A; --soft: #EFE3B8;
   --red: #D92D20; --link: #B42318; --on-red: #FFFFFF;
   --art-line: rgba(10,10,10,.14); --art-d: #0A0A0A; --art-h: #D92D20; --art-mark: #0A0A0A; --block: #0A0A0A; --on-block: #F6ECC9; --art-text: #4A4436; --art-d-soft: #EECBA7; --art-mark-soft: #DC6E58;
-  --logo: #0A0A0A; --logo-bg-op: 0.08; --hover: #F7EDD0;
+  --logo: #0A0A0A; --logo-bg-op: 0.08; --hover: #F2E3B3;
   --b: 3px; --sh: 5px 5px 0 var(--red); --sh-red: 8px 8px 0 var(--red);
   --wrap: 1200px; --pad: 32px;
   /* Sakuga VFX lấy màu từ các biến --sk-* */
