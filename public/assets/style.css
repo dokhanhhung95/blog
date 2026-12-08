@@ -597,3 +597,7 @@ html.hdr-show .post-body .toc { top: calc(var(--hh, 80px) + 16px); transition: t
 @media (max-width: 767px) {
   .site-header.docked, .home-bar.docked { padding-top: 10px; padding-bottom: 10px; }
 }
+
+/* Trang chuyên mục: mô tả luôn xuống dòng dưới tiêu đề và trải hết chiều ngang */
+.cat-head .desc { flex: 1 1 100%; max-width: none; margin-top: 8px; }
+.cat-head .desc p { max-width: none; }
