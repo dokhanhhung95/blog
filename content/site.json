@@ -1,7 +1,6 @@
 {
   "title": "Hugh Do",
   "tagline": "Game, Football, Design & More",
-  "description": "Nơi Hugh Do chia sẻ góc nhìn chủ quan về những tựa game đã chơi, nhịp đập bóng đá qua lăng kính fan Liverpool và hành trình làm nghề thiết kế UX/UI.",
   "quote": "Pixel by pixel. Quest by quest. Match by match.",
   "url": "https://hughdo.com",
   "email": "dokhanhhung95@gmail.com",
@@ -9,7 +8,7 @@
     {
       "slug": "game",
       "name": "Game",
-      "description": "Cảm nhận về những tựa game mình chơi và hành trình tự học làm game."
+      "description": "Cảm nhận bản thân về các tựa game tôi chơi & chia sẻ hành trình tự học làm game."
     },
     {
       "slug": "football",
@@ -22,14 +21,15 @@
       "description": "Ghi chép từ công việc UX/UI: quy trình, công cụ và những bài học khi thiết kế sản phẩm."
     },
     {
-      "slug": "more",
-      "name": "More",
-      "description": "Nơi lưu trữ những random thoughts, không chỉn chu về mặt chữ nghĩa."
+      "slug": "tech",
+      "name": "Tech",
+      "description": "Khu vực dành cho công nghệ, máy móc và những thứ khó hiểu."
     }
   ],
   "about": {
     "heading_line1": "Xin chào,",
     "heading_line2": "Tôi là Hugh.",
     "intro": "UX/UI designer, thích Pokémon, Zelda, Liverpool FC. Đây là nơi tôi ghi lại những thứ mình chơi, xem và làm."
-  }
+  },
+  "description": "Nơi Hugh Do chia sẻ góc nhìn chủ quan về những tựa game đã chơi, nhịp đập bóng đá qua lăng kính fan Liverpool và hành trình làm nghề thiết kế UX/UI."
 }
