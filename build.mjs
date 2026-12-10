@@ -15,7 +15,7 @@ const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/site.json'), 'u
 const SITE_URL = (process.env.SITE_URL || site.url).replace(/\/$/, '');
 const cats = site.categories;
 // Chữ hiệu ứng âm thanh kiểu manga cho từng chuyên mục / trang
-const SFX = { game: 'ドン!', football: 'ゴール!', design: 'キラッ', tech: 'ザワ…', more: 'ザワ…', all: 'ズラッ', archive: 'シーン…', search: 'ジーッ', about: 'ヨッ!', nf: 'ガーン' };
+const SFX = { game: 'ドン!', football: 'ゴール!', design: 'キラッ', tech: 'ピピッ', more: 'ザワ…', all: 'ズラッ', archive: 'シーン…', search: 'ジーッ', about: 'ヨッ!', nf: 'ガーン' };
 const sfx = k => `<span class="sfx" aria-hidden="true">${SFX[k] || ''}</span>`;
 const catBySlug = Object.fromEntries(cats.map(c => [c.slug, c]));
 
