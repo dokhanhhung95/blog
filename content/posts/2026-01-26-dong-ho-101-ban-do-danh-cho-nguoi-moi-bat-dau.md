@@ -1,9 +1,12 @@
 ---
-title: "Đồng Hồ 101: Bản Đồ Dành Cho Người Mới Bắt Đầu"
+title: 'Đồng Hồ 101: Bản Đồ Dành Cho Người Mới Bắt Đầu'
 date: 2026-01-26
 category: tech
 tags: []
 cover: /images/2026/01/image.webp
+excerpt: ''
+draft: false
+archived: false
 wp_url: /2026/01/26/dong-ho-101-ban-do-danh-cho-nguoi-moi-bat-dau/
 ---
 
@@ -38,8 +41,9 @@ Có 2 cách chính để bộ máy lấy năng lượng: thông qua **Pin** (bat
 
 - **Cơ chế:** Năng lượng được tích trữ trong một lò xo (gọi là dây cót). Khi lò xo bung ra từ từ, nó làm quay các bánh răng. Có 2 cách tích cót:
 
-***Hand-winding (Lên cót tay):*** Bạn phải vặn núm hàng ngày để nạp năng lượng.
-- ***Automatic (Tự động):***Có thêm một con văng (rotor) đằng sau. Khi cổ tay bạn cử động, con văng xoay và tự động nạp cót cho đồng hồ.
+**_Hand-winding (Lên cót tay):_** Bạn phải vặn núm hàng ngày để nạp năng lượng.
+
+**_Automatic (Tự động):_** Có thêm một con văng (rotor) đằng sau. Khi cổ tay bạn cử động, con văng xoay và tự động nạp cót cho đồng hồ.
 
 Một chiếc đồng hồ, dù là chạy pin hay cơ, cũng đều phục vụ cho 1 mục đích nào đó.
 
@@ -114,7 +118,7 @@ Là phân khúc dành cho những người muốn đeo đồng hồ "xịn", th�
 - Orient & Orient Star
 - Citizen
 - San Martin (hãng đồng hồ còn trẻ của Trung Quốc)
-- Zelos (của Singapore, cũng có chiếc lên tới ~$2,500 nhưng giá đó thì hơi kén người chơi)
+- Zelos (của Singapore, cũng có chiếc lên tới \~$2,500 nhưng giá đó thì hơi kén người chơi)
 
 ## III. Kiểu dáng đồng hồ
 
@@ -132,19 +136,19 @@ Hướng tới sự lịch lãm, tối giản, tinh tế. Phù hợp đeo đi l�
 
 Như tên gọi, đây là những công cụ trước khi là món đồ thời trang, vì thế những chiếc này thường có kích thước dial to hơn dress watch (40-44mm so với 36-40 của Dress Watch). Nó được tạo ra để phục vụ một số mục đích nhất định: Diver - lặn, GMT -  giờ quốc tế, Pilot - phi công, Chronograph - bấm giờ.
 
-**Diver:** dành cho thợ lặn, có niềng xoay bezel thể hiện 10,20,30,40,50 phút ở vòng ngoài dial, giúp thợ lặn tính thời gian bình dưỡng khí. Bên cạnh đó, kim và cọc số luôn có dạ quang lớn để xem trong bóng tối. Những năm 2020 gần đây, dòng này và chronograph rất được ưa chuộng, với những đại diện tiêu biểu: *Rolex Submariners; Omega Seamaster; Longines Hydro Conquest; TAG Heuer Aquaracer, CW C60 Trident Pro 300...*
+**Diver:** dành cho thợ lặn, có niềng xoay bezel thể hiện 10,20,30,40,50 phút ở vòng ngoài dial, giúp thợ lặn tính thời gian bình dưỡng khí. Bên cạnh đó, kim và cọc số luôn có dạ quang lớn để xem trong bóng tối. Những năm 2020 gần đây, dòng này và chronograph rất được ưa chuộng, với những đại diện tiêu biểu: _Rolex Submariners; Omega Seamaster; Longines Hydro Conquest; TAG Heuer Aquaracer, CW C60 Trident Pro 300..._
 
 ![](/images/2026/01/image-13.webp)
 
-**GMT:** dành cho phi công hoặc những người sống nhiều múi giờ. Thoạt nhìn thì khá giống với diver, nhưng niềng xoay bezel được thể hiện số 0-2-4-..-24h, và thường có 4 kim thay vì 3 so với Diver. Đại diện tiêu biểu thì ta có *Rolex GMT MasterII "Batman"*
+**GMT:** dành cho phi công hoặc những người sống nhiều múi giờ. Thoạt nhìn thì khá giống với diver, nhưng niềng xoay bezel được thể hiện số 0-2-4-..-24h, và thường có 4 kim thay vì 3 so với Diver. Đại diện tiêu biểu thì ta có _Rolex GMT MasterII "Batman"_
 
 ![](/images/2026/01/image-14.webp)
 
-**Pilot:** dành cho phi công, với núm chỉnh giờ khá to để vặn đc khi đeo găng tay; cọc số thường to rõ ràng, có thể nhìn được trong điều kiện rung lắc củ buồng lái máy bay. Đại diện của dòng này phải nhắc đến *IWC* và *Breitling*.
+**Pilot:** dành cho phi công, với núm chỉnh giờ khá to để vặn đc khi đeo găng tay; cọc số thường to rõ ràng, có thể nhìn được trong điều kiện rung lắc củ buồng lái máy bay. Đại diện của dòng này phải nhắc đến _IWC_ và _Breitling_.
 
 ![](/images/2026/01/image-15.webp)
 
-**Chronograph:** dành cho thể thao, ban đầu là đua ô tô, có chức năng bấm giờ. Ở phía bên phải, thay vì chỉ có 1 núm xoay, ta có thêm 2 nút bấm nữa: 1 nút bấm giờ cho kim giây chạy và 1 nút reset vị trí kim giây. Mặt số thường có thêm 2 vòng tròn+kim nữa, trông rất thể thao (nếu phay dial trắng thì ta có mặt Panda). Một số chiếc nổi bật: *Omega Speedmaster, Rolex Daytona, TAG Heuer Monaco...*
+**Chronograph:** dành cho thể thao, ban đầu là đua ô tô, có chức năng bấm giờ. Ở phía bên phải, thay vì chỉ có 1 núm xoay, ta có thêm 2 nút bấm nữa: 1 nút bấm giờ cho kim giây chạy và 1 nút reset vị trí kim giây. Mặt số thường có thêm 2 vòng tròn+kim nữa, trông rất thể thao (nếu phay dial trắng thì ta có mặt Panda). Một số chiếc nổi bật: _Omega Speedmaster, Rolex Daytona, TAG Heuer Monaco..._
 
 ![](/images/2026/01/image-17.webp)
 
