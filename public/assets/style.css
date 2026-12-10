@@ -588,7 +588,7 @@ html, body { overflow-x: clip; }
 /* nền và vạch mực tràn hết chiều ngang dù header có max-width */
 .site-header.docked::before, .home-bar.docked::before {
   content: ''; position: absolute; z-index: -1; top: 0; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%);
-  background: var(--bg); border-bottom: var(--b) solid var(--ink); box-shadow: 0 4px 0 var(--red);
+  background: var(--bg); border-bottom: var(--b) solid var(--ink);
 }
 .home-bar.docked .logo-link { display: inline-flex; }
 .site-header.docked .top-nav { gap: 22px; }
