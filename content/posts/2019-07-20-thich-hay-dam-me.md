@@ -1,7 +1,7 @@
 ---
 title: "Thích hay Đam mê?"
 date: 2019-07-20
-category: more
+category: tech
 tags: ["chia sẻ"]
 cover: /images/2019/07/9c506-1k97bu3z178xi1lqbqnbrsw.webp
 archived: true

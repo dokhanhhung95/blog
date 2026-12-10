@@ -1,7 +1,7 @@
 ---
 title: "\"Thằng chột\" hay \"Gà què\"?"
 date: 2019-07-20
-category: more
+category: tech
 tags: []
 cover: /images/2019/07/m6rt4myfq7ct8j9m2aec_jakegivens-sunset-in-the-park.webp
 archived: true

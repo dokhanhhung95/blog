@@ -1,7 +1,7 @@
 ---
 title: "Giấc mơ"
 date: 2019-12-22
-category: more
+category: tech
 tags: []
 cover: /images/2019/12/ezhma4ac2iwbtho5mswh.webp
 archived: true

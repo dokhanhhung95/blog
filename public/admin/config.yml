@@ -45,7 +45,7 @@ collections:
       - { label: Game, field: category, pattern: game }
       - { label: Football, field: category, pattern: football }
       - { label: Design, field: category, pattern: design }
-      - { label: More, field: category, pattern: more }
+      - { label: Tech, field: category, pattern: tech }
       - { label: Bản nháp, field: draft, pattern: true }
       - { label: Lưu trữ, field: archived, pattern: true }
     fields:
@@ -59,7 +59,7 @@ collections:
           - { label: Game, value: game }
           - { label: Football, value: football }
           - { label: Design, value: design }
-          - { label: More, value: more }
+          - { label: Tech, value: tech }
       - { label: Thẻ, name: tags, widget: list, required: false, default: [] }
       - { label: Ảnh bìa, name: cover, widget: image, required: false, hint: "Nên dùng ảnh ngang, rộng tối thiểu 1600px." }
       - { label: Tóm tắt, name: excerpt, widget: text, required: false, hint: "Bỏ trống thì tự lấy đoạn đầu tiên." }

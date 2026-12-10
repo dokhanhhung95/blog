@@ -281,10 +281,9 @@ img { max-width: 100%; height: auto; }
 .prose figure img { margin: 0; }
 .prose figcaption { margin-top: 12px; font-size: 14px; line-height: 1.5; font-weight: 600; color: var(--muted); }
 .prose blockquote {
-  position: relative; margin: 44px 0; padding: 22px 26px; background: var(--card); border: var(--b) solid var(--ink); border-radius: 28px; box-shadow: var(--sh);
-  font-size: 22px; font-weight: 800; font-style: italic; line-height: 1.45; color: var(--fg);
+  margin: 36px 0; padding: 4px 0 4px 22px; border-left: 6px solid var(--red);
+  font-size: 21px; font-weight: 500; font-style: italic; line-height: 1.55; color: var(--fg);
 }
-.prose blockquote::after { content: ''; position: absolute; left: 44px; bottom: -19px; width: 26px; height: 26px; background: var(--card); border-right: var(--b) solid var(--ink); border-bottom: var(--b) solid var(--ink); transform: skewX(30deg) rotate(45deg); }
 .prose blockquote p { margin: 0 0 10px; }
 .prose blockquote p:last-child { margin: 0; }
 /* Nguồn tham khảo: lùi về hậu cảnh – chữ nhỏ, màu dịu, đánh số, gạch chân chỉ khi hover */
@@ -336,7 +335,7 @@ img { max-width: 100%; height: auto; }
   .prose > p:first-of-type { font-size: 19px; }
   .prose h2 { margin-top: 44px; font-size: 25px; line-height: 1.25; }
   .prose h3 { font-size: 21px; }
-  .prose blockquote { font-size: 19px; padding: 18px 20px; }
+  .prose blockquote { font-size: 18px; padding: 2px 0 2px 16px; border-left-width: 5px; }
   .read-next { padding-top: 64px; }
 }
 

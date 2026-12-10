@@ -15,7 +15,7 @@ const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/site.json'), 'u
 const SITE_URL = (process.env.SITE_URL || site.url).replace(/\/$/, '');
 const cats = site.categories;
 // Chữ hiệu ứng âm thanh kiểu manga cho từng chuyên mục / trang
-const SFX = { game: 'ドン!', football: 'ゴール!', design: 'キラッ', more: 'ザワ…', all: 'ズラッ', archive: 'シーン…', search: 'ジーッ', about: 'ヨッ!', nf: 'ガーン' };
+const SFX = { game: 'ドン!', football: 'ゴール!', design: 'キラッ', tech: 'ザワ…', more: 'ザワ…', all: 'ズラッ', archive: 'シーン…', search: 'ジーッ', about: 'ヨッ!', nf: 'ガーン' };
 const sfx = k => `<span class="sfx" aria-hidden="true">${SFX[k] || ''}</span>`;
 const catBySlug = Object.fromEntries(cats.map(c => [c.slug, c]));
 
@@ -87,7 +87,7 @@ function loadPosts() {
     const date = stamp.slice(0, 10);
     const slug = data.slug || file.replace(/\.md$/, '').replace(/^\d{4}-\d{2}-\d{2}-/, '');
     const url = data.wp_url || `/${date.slice(0, 4)}/${date.slice(5, 7)}/${date.slice(8, 10)}/${slug}/`;
-    const category = catBySlug[data.category] ? data.category : 'more';
+    const category = catBySlug[data.category] ? data.category : cats[cats.length - 1].slug;
 
     const toc = []; const used = new Set();
     const renderer = {
@@ -245,7 +245,7 @@ const coverImg = (src, alt, eager = false) => src ? `<img src="${esc(src)}" alt=
 // ---------- các trang ----------
 function homePage(posts) {
   const [latest, ...rest] = posts;
-  const nav = cats.map((c, i) => `<a href="${catUrl(c.slug)}" data-i="${i}"><span class="lbl">${c.slug === 'more' ? '<span class="amp">&amp; </span>' : ''}${esc(c.name)}</span></a>`).join('');
+  const nav = cats.map((c, i) => `<a href="${catUrl(c.slug)}" data-i="${i}"><span class="lbl">${i === cats.length - 1 ? '<span class="amp">&amp; </span>' : ''}${esc(c.name)}</span></a>`).join('');
   const art = `<svg id="art" viewBox="-150 -60 900 700" fill="none" aria-hidden="true">
 <g style="stroke: var(--art-line); opacity: 0.4" stroke-width="1"><line x1="-200" y1="348.8" x2="800" y2="-214.0" vector-effect="non-scaling-stroke"/><line x1="-200" y1="-212.8" x2="800" y2="350.0" vector-effect="non-scaling-stroke"/><line x1="-200" y1="261.2" x2="800" y2="824.0" vector-effect="non-scaling-stroke"/><line x1="-200" y1="822.8" x2="800" y2="260.0" vector-effect="non-scaling-stroke"/><line x1="84" y1="-120" x2="84" y2="720" vector-effect="non-scaling-stroke"/><line x1="514" y1="-120" x2="514" y2="720" vector-effect="non-scaling-stroke"/><line x1="299" y1="-120" x2="299" y2="720" stroke-dasharray="4 6" vector-effect="non-scaling-stroke"/><line x1="-200" y1="305" x2="800" y2="305" stroke-dasharray="4 6" vector-effect="non-scaling-stroke"/></g>
 <text x="566" y="220" style="fill: var(--art-text); opacity: 0.45" font-size="14" font-family="Be Vietnam Pro, sans-serif" letter-spacing="1">30°</text>

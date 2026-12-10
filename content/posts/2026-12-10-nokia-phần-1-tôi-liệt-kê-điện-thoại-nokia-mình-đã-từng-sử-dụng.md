@@ -1,7 +1,7 @@
 ---
 title: 'Nokia (Phần 1): Tôi liệt kê điện thoại Nokia mình đã từng sử dụng'
 date: 2026-12-10T09:08
-category: more
+category: tech
 tags:
   - phone
   - technology

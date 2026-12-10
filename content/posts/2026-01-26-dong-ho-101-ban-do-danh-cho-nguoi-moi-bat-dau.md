@@ -1,7 +1,7 @@
 ---
 title: "Đồng Hồ 101: Bản Đồ Dành Cho Người Mới Bắt Đầu"
 date: 2026-01-26
-category: more
+category: tech
 tags: []
 cover: /images/2026/01/image.webp
 wp_url: /2026/01/26/dong-ho-101-ban-do-danh-cho-nguoi-moi-bat-dau/

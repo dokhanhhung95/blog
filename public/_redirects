@@ -1,10 +1,12 @@
 /category/game/*      /chuyen-muc/game/      301
 /category/football/*  /chuyen-muc/football/  301
 /category/design/*    /chuyen-muc/design/    301
-/category/life/*      /chuyen-muc/more/      301
+/category/life/*      /chuyen-muc/tech/      301
 /category/*           /tat-ca/               301
 /tag/*                /tat-ca/               301
 /feed/*               /rss.xml               301
 /feed                 /rss.xml               301
 /about/*              /gioi-thieu/           301
 /2026/12/04/vi-sao-ui-cua-persona-dep-den-vay/*  /2026/12/04/dang-sau-giao-dien-menu-sexy-cua-persona/  301
+/chuyen-muc/more/* /chuyen-muc/tech/:splat 301
+/chuyen-muc/more /chuyen-muc/tech/ 301
