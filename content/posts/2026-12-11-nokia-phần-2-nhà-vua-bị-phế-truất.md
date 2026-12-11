@@ -6,7 +6,7 @@ tags:
   - phone
   - nokia
   - tech
-cover: ''
+cover: /images/uploads/pasted-image-1796973834885.webp
 excerpt: ''
 draft: false
 archived: false
