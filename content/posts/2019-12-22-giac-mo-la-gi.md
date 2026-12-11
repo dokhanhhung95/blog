@@ -1,10 +1,12 @@
 ---
-title: "Giấc mơ"
+title: Giấc mơ
 date: 2019-12-22
 category: tech
 tags: []
 cover: /images/2019/12/ezhma4ac2iwbtho5mswh.webp
-archived: true
+excerpt: ''
+draft: false
+archived: false
 wp_url: /2019/12/22/giac-mo-la-gi/
 ---
 
