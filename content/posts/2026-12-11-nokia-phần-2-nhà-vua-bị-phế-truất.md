@@ -18,10 +18,11 @@ Hôm trước, tôi đã liệt kê những chiếc Nokia mà mình từng đư�
 
 ![symbian foundation](/images/uploads/lien-minh-86829.webp)
 
-- Từ năm 1998, Nokia đã cùng Psion, Ericsson, Motorola lập ra Symbian.
-- Năm 2008, khi iPhone và Android bắt đầu nổi lên, Nokia mua đứt Symbian rồi lập Symbian Foundation, mở mã nguồn và kéo thêm đồng minh (Samsung, Sony Ericsson, Motorola, LG...).
-- Tuy nhiên khi đã mua lại, Nokia nắm gần hết quyền điều hành. Họ biến Symbian thành sân chơi phù hợp với mình nhất có thể, mặc kệ các đồng minh khác phải khó khăn trong việc tích hợp. Vì vậy, thay vì dành công sức nghiên cứu nâng cấp hệ điều hành, các đồng minh lại phải nghĩ xem làm sao để dùng được Symbian trên thiết bị của mình. Từ đó hệ điều hành Symbian dậm chân tại chỗ.
-- Các đồng minh khác cho rằng: nếu cứ độc quyền thế này thì Nokia cũng bành trướng và độc tài khác gì Microsoft, mình không nên theo phe này nữa. Khoảng năm 2010, Samsung, Sony Ericsson lần lượt rút, để lại Nokia ôm Symbian một mình.
+- Năm 1998, Nokia đã cùng Psion, Ericsson, Motorola lập ra Symbian Ltd (sau có thêm Panasonic, Siemens, Sony Ericsson tham gia cổ phần). Từ việc liên doanh vì lo ngại sự thành công của Microsoft kéo dài sang mảng điện thoại (lúc bấy giờ MS đang thống trị với Windows trên PC) Symbian đã thành công lớn trong khoảng 10 năm tiếp theo: trở thành hệ điều hành phổ biến nhất thế giới ở mảng điện thoại, đi cùng với sự phát triển thịnh vượng của Nokia.
+- Năm 2008, khi iPhone và Android bắt đầu nổi lên, Nokia mua đứt Symbian Ltd, rồi lập Symbian Foundation, mở mã nguồn và kéo thêm đồng minh (Samsung, Sony Ericsson, Motorola, LG...).
+- Khi đã mua lại, Nokia nắm gần hết quyền điều hành. Họ thuyết phục Sony Ericsson bỏ giao diện UIQ, NTT Docomo bỏ MOAP, tất cả cùng dùng S60 của Nokia.
+- Symbian được thiết kế từ những năm 1990 cho điện thoại bộ nhớ ít, pin yếu và dùng bàn phím. Khi Apple giới thiệu chiếc iPhone đầu tiên màn hình cảm ứng điện dung đa điểm, thế giới đã thay đổi, và Nokia chỉ có thể "vá" thêm cảm ứng lên một nền móng cũ (chiếc 5800 phải ấn, chọc chứ không phải chạm là ví dụ rõ nhất). Trong khi việc viết app cho Symbian lại khó đến mức lập trình viên lần lượt bỏ sang iOS và Android.
+- Các đồng minh dần nhận ra: ở lại đồng nghĩa với đi theo con đường Nokia vạch sẵn. Năm 2010, Samsung và Sony Ericsson lần lượt bỏ sang Android (LG và Motorola đã rời từ trước). Tháng 11/2010, Nokia ôm Symbian về lại một mình, và Symbian Foundation đóng cửa ngay sau đó.
 
 ## iPhone và Android xuất hiện
 
