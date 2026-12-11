@@ -1,0 +1,56 @@
+---
+title: 'Nokia (Phần 2): Nhà vua bị phế truất'
+date: 2026-12-11T13:32
+category: tech
+tags:
+  - phone
+  - nokia
+  - tech
+cover: ''
+excerpt: ''
+draft: false
+archived: false
+---
+
+Hôm trước, tôi đã liệt kê những chiếc Nokia mà mình từng được trải nghiệm. Nokia hồi đó có ở mọi nơi xung quanh chúng ta. Vậy mà chỉ sau vài năm kể từ lúc đó, không ai còn mặn mà với gã khổng lồ đến từ Phần Lan nữa. Vậy lý do gì dẫn đến việc sạch bóng điện thoại Nokia trên thị trường hiện nay? Để giải thích việc này, chúng ta cần tìm hiểu cách hoạt động của doanh nghiệp họ, và bối cảnh thị trường lúc đó.
+
+## Liên minh Symbian: 
+
+- Từ năm 1998, Nokia đã cùng Psion, Ericsson, Motorola lập ra Symbian, để dành thị phần với Microsoft khi đó nhảy vào ngành sản xuất điện thoại với tên gọi WinMo.
+- Năm 2008, khi iPhone và Android bắt đầu nổi lên, Nokia mua đứt Symbian rồi lập Symbian Foundation, mở mã nguồn và kéo thêm đồng minh (Samsung, Sony Ericsson, Motorola, LG...).
+- Tuy nhiên khi đã mua lại, Nokia nắm gần hết quyền điều hành. Họ biến Symbian thành sân chơi phù hợp với mình nhất có thể, mặc kệ các đồng minh khác phải khó khăn trong việc tích hợp. Vì vậy, thay vì dành công sức nghiên cứu nâng cấp hệ điều hành, các đồng minh lại phải nghĩ xem làm sao để dùng được Symbian trên thiết bị của mình. Từ đó hệ điều hành Symbian dậm chân tại chỗ.
+- Các đồng minh khác cho rằng: nếu cứ độc quyền thế này thì Nokia cũng bành trướng và độc tài khác gì Microsoft, mình không nên theo phe này nữa. Khoảng năm 2010, Samsung, Sony Ericsson lần lượt rút, để lại Nokia ôm Symbian một mình.
+
+## iPhone và Android xuất hiện
+
+- Cùng thời gian này, iOS của Apple và Android của Google nổi lên như một hiện tượng thách thức gã khổng lồ Nokia. Nokia mạnh về phần cứng, camera, độ bền, mạng lưới phân phối, nhưng thua ở 2 thứ cực kỳ chí mạng: công nghệ cảm ứng và hệ sinh thái ứng dụng.
+- Symbian quá cũ, gồng mãi mới làm được cảm ứng, chính là con 5800 XpressMusic (2008). Màn cảm ứng điện trở lỗi lên lỗi xuống, phải đến N8 (2010, Symbian^3) mới có cảm ứng đa điểm, nhưng lúc đó đã muộn. Còn kho ứng dụng Ovi Store thì nghèo nàn, hơn nữa các developer cũng rất ngại làm cho Symbian vì khó tích hợp.
+- Ở thị trường Bắc Mỹ, Nokia cũng thua thiệt so với đối thủ vì cứng nhắc từ chối tùy biến máy (cài app nhà mạng, in logo) theo ý các nhà mạng Mỹ và lơ là chuẩn mạng CDMA. Ngược lại, Apple chơi ván bài cực cao tay: bắt tay độc quyền với AT&T nhưng ép ngược lại nhà mạng này phải giao toàn quyền kiểm soát trải nghiệm máy cho mình. Kết quả là Apple đánh trọn Bắc Mỹ và chiếm luôn niềm tin ở phân khúc cao cấp.
+- Google thì đi nghách khác, họ làm hệ điều hành mà không bán cho bên nào cả, phát miễn phí cho các cty phần cứng. Các đồng minh Symbian chuyển qua Android. Ban đầu họ đánh phân khúc tầm trung. Khi tầm trung đã bão hoà, các cty lớn đánh lên cao cấp, các cty nhỏ, cty mới lại đánh tầm trung để lấp khoảng trống đó.
+- Sự phổ biến bất ngờ của Android đã khiến Nokia trở tay không kịp (bạn cứ tưởng tượng thử xem có bao nhiêu hãng điện thoại chơi với Android, bao nhiêu máy bán ra thị trường). Với một hệ điều hành cổ lỗ sỹ không có khả năng cải tổ như Symbia, Nokia cảm thấy vô phương. Lúc này Microsoft đến.
+
+## Canh bạc Hệ điều hành Windows Phone
+
+Ghi chú: Windows Phone (hay WP viết tắt) là tôi đang nói đến hệ điều hành - tương tự với iOS hay Android. Đừng nhầm sang máy nhé. Tên máy là Nokia Lumia.
+
+- Năm 2010, Microsoft bỏ hẳn dự án WinMo, bắt tay với Nokia để triển khai hệ điều hành có tên gọi Windows Phone 7 (cách đặt tên tương tự với Windows 7, Windows 8...). Cùng năm, Stephen Elop từ Microsoft sang làm CEO Nokia. Tháng 2/2011, Elop ra bản memo "nền tảng đang cháy" (burning platform), khai tử Symbian lẫn MeeGo (MeeGo là hệ điều hành bắt tay với Linux để phát triển, nhưng cũng không đến đâu) và chọn Windows Phone cho dòng Lumia. Tham vọng cao, nửa muốn bán bản quyền cho nhiều hãng như Android, nửa muốn kiểm soát chặt như Apple. Rốt cục họ chẳng được gì cả.
+- Lý do: Windows Phone là hệ điều hành đóng và quá khắt khe. Microsoft quy định cứng cấu hình phần cứng, nên cấu hình máy luôn khiêm tốn hơn đối thủ. Khi họ ra mắt HĐH Windows Phone 8, những chiếc máy Lumia cũ chạy WP7 lại không thể nâng cấp lên, do WP8 đã đổi hẳn kernel - là phần lõi của hệ điều hành. Điều này lập tức khiên người dùng phát rồ. Điều này không khác gì bạn mua 1 chiếc Laptop chạy Wins7, sau đó có HĐH mới lại không thể nâng cấp, phải mua máy mới hoàn toàn. Doanh số bán máy Lumia tụt thê thảm.
+- Đã thế, đối thủ là Google còn bồi thêm đòn chí mạng khi nhất quyết không làm app chính chủ cho Windows Phone. Người dùng Lumia muốn dùng YouTube, Maps, Gmail... thì phải chạy trên browser. Trong khi iPhone và các máy chạy Android khác đều có app chính chủ.
+- Kết quả là các nhà phát triển từ bỏ nền tảng. Hệ điều hành thì vẫn được đánh giá là mượt, nhưng kho ứng dụng nghèo nàn, thiếu cả những app phổ biến nhất. Kết quả tất yếu là người dùng quay lưng.
+
+## Bán mình và những năm tháng lay lắt
+
+- Tháng 9/2013, Nokia chính thức bán mảng điện thoại cho Microsoft với giá khoảng 5,44 tỷ euro. Thương vụ hoàn tất vào tháng 4/2014.
+- Thử nghiệm cuối cùng trước khi về tay Microsoft, chính Nokia tung ra dòng Nokia X (2/2014): chạy Android nhưng custom giao diện giống Windows Phone, thay dịch vụ Google bằng của Microsoft (Bing, OneDrive, Skype...). Cấu hình yếu, trải nghiệm nửa vời. Tháng 7/2014, Microsoft khai tử Nokia X, kèm theo đợt cắt giảm 18.000 nhân sự, chủ yếu là của Nokia.
+- Sau này, Microsoft bỏ dần tên Nokia, chuyển sang "Microsoft Lumia". Khoảng 2017, Windows Phone / Windows 10 Mobile chính thức khép lại hành trình.
+- Năm 2016, Microsoft bán mảng điện thoại phổ thông cho FIH Mobile (công ty con của Foxconn) và HMD Global - một công ty Phần Lan do cựu nhân viên Nokia lập ra. HMD thuê quyền dùng thương hiệu Nokia 10 năm, từ 2017 ra điện thoại Nokia chạy Android (kèm bản 3310 hồi sinh). FIH Mobile sản xuất.
+- Những chiếc điện thoại Nokia dưới tay HMD cũng nhận được đánh giá tích cực ở mấy năm đầu (với Nokia 6, Nokia 8...). Nhưng đó là phân khúc máy giá rẻ, còn miếng bánh lớn khi này hoàn toàn thuộc về Apple với iPhone và Samsung với dòng Galaxy. Đến 2024, HMD chuyển sang bán điện thoại mang thương hiệu riêng; đến đầu 2025 thì khai tử hẳn smartphone Nokia, trước cả khi bản quyền hết hạn (3/2026). Riêng mảng "cục gạch" được gia hạn thêm, theo báo chí là tới khoảng 2028–2029.
+- Về phía công ty Nokia (bên mạng viễn thông) cũng năm 2016, họ mua Withings - hãng thiết bị sức khỏe đeo tay của Pháp - với giá 170 triệu euro, đổi tên thành Nokia Health, ý định quay lại mảng tiêu dùng. Kết quả kém, đến 2018 bán trả lại cho nhà sáng lập Withings. Thêm một nước đi không đâu vào đâu của Nokia
+
+## TLDR:
+
+- Tóm lại, Nokia dần biến mất trên thị trường vào khoảng năm 2012-2013, ngậm ngùi chứng kiến iPhone và Android Phone lên ngôi.
+- Nguyên nhân: Sai lầm trong hoạch định chiến lược, chọn đồng minh, và chủ quan khi cho rằng mình đang thống lĩnh thị trường.
+- Phần cứng dù có tốt đến mấy, nếu không xây dựng được hệ sinh thái đủ tốt, người dùng cũng sẽ không lựa chọn.
+
+Bạn có thắc mắc giống tôi là Công ty Nokia năm 2026 đang như thế nào không? Câu trả lời tôi sẽ cập nhật ở bài viết sau.
