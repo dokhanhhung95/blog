@@ -4,9 +4,8 @@ date: 2026-12-10T09:08
 category: tech
 tags:
   - phone
-  - technology
+  - tech
   - nokia
-  - phân tích công nghệ
 cover: /images/uploads/pasted-image-1796868484826.webp
 excerpt: Mấy hôm nay nói chuyện với đồng nghiệp lại lạc sang chủ đề Nokia. Tôi thử đếm lại xem mình từng cầm qua bao nhiêu máy.
 draft: false
