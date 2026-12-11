@@ -14,7 +14,7 @@ archived: false
 
 Hôm trước, tôi đã liệt kê những chiếc Nokia mà mình từng được trải nghiệm. Nokia hồi đó có ở mọi nơi xung quanh chúng ta. Vậy mà chỉ sau vài năm kể từ lúc đó, không ai còn mặn mà với gã khổng lồ đến từ Phần Lan nữa. Vậy lý do gì dẫn đến việc sạch bóng điện thoại Nokia trên thị trường hiện nay? Để giải thích việc này, chúng ta cần tìm hiểu cách hoạt động của doanh nghiệp họ, và bối cảnh thị trường lúc đó.
 
-## Liên minh Symbian: 
+## Liên minh Symbian
 
 - Từ năm 1998, Nokia đã cùng Psion, Ericsson, Motorola lập ra Symbian, để dành thị phần với Microsoft khi đó nhảy vào ngành sản xuất điện thoại với tên gọi WinMo.
 - Năm 2008, khi iPhone và Android bắt đầu nổi lên, Nokia mua đứt Symbian rồi lập Symbian Foundation, mở mã nguồn và kéo thêm đồng minh (Samsung, Sony Ericsson, Motorola, LG...).
