@@ -6,7 +6,7 @@ tags:
   - phone
   - nokia
   - tech
-cover: /images/uploads/pasted-image-1796973834885.webp
+cover: /images/uploads/pasted-image-1796974140492.webp
 excerpt: ''
 draft: false
 archived: false
@@ -14,9 +14,11 @@ archived: false
 
 Hôm trước, tôi đã liệt kê những chiếc Nokia mà mình từng được trải nghiệm. Nokia hồi đó có ở mọi nơi xung quanh chúng ta. Vậy mà chỉ sau vài năm kể từ lúc đó, không ai còn mặn mà với gã khổng lồ đến từ Phần Lan nữa. Vậy lý do gì dẫn đến việc sạch bóng điện thoại Nokia trên thị trường hiện nay? Để giải thích việc này, chúng ta cần tìm hiểu cách hoạt động của doanh nghiệp họ, và bối cảnh thị trường lúc đó.
 
-## Liên minh Symbian
+## Symbian
 
-- Từ năm 1998, Nokia đã cùng Psion, Ericsson, Motorola lập ra Symbian, để dành thị phần với Microsoft khi đó nhảy vào ngành sản xuất điện thoại với tên gọi WinMo.
+![symbian foundation](/images/uploads/lien-minh-86829.webp)
+
+- Từ năm 1998, Nokia đã cùng Psion, Ericsson, Motorola lập ra Symbian.
 - Năm 2008, khi iPhone và Android bắt đầu nổi lên, Nokia mua đứt Symbian rồi lập Symbian Foundation, mở mã nguồn và kéo thêm đồng minh (Samsung, Sony Ericsson, Motorola, LG...).
 - Tuy nhiên khi đã mua lại, Nokia nắm gần hết quyền điều hành. Họ biến Symbian thành sân chơi phù hợp với mình nhất có thể, mặc kệ các đồng minh khác phải khó khăn trong việc tích hợp. Vì vậy, thay vì dành công sức nghiên cứu nâng cấp hệ điều hành, các đồng minh lại phải nghĩ xem làm sao để dùng được Symbian trên thiết bị của mình. Từ đó hệ điều hành Symbian dậm chân tại chỗ.
 - Các đồng minh khác cho rằng: nếu cứ độc quyền thế này thì Nokia cũng bành trướng và độc tài khác gì Microsoft, mình không nên theo phe này nữa. Khoảng năm 2010, Samsung, Sony Ericsson lần lượt rút, để lại Nokia ôm Symbian một mình.
@@ -33,12 +35,16 @@ Hôm trước, tôi đã liệt kê những chiếc Nokia mà mình từng đư�
 
 Ghi chú: Windows Phone (hay WP viết tắt) là tôi đang nói đến hệ điều hành - tương tự với iOS hay Android. Đừng nhầm sang máy nhé. Tên máy là Nokia Lumia.
 
-- Năm 2010, Microsoft bỏ hẳn dự án WinMo, bắt tay với Nokia để triển khai hệ điều hành có tên gọi Windows Phone 7 (cách đặt tên tương tự với Windows 7, Windows 8...). Cùng năm, Stephen Elop từ Microsoft sang làm CEO Nokia. Tháng 2/2011, Elop ra bản memo "nền tảng đang cháy" (burning platform), khai tử Symbian lẫn MeeGo (MeeGo là hệ điều hành bắt tay với Linux để phát triển, nhưng cũng không đến đâu) và chọn Windows Phone cho dòng Lumia. Tham vọng cao, nửa muốn bán bản quyền cho nhiều hãng như Android, nửa muốn kiểm soát chặt như Apple. Rốt cục họ chẳng được gì cả.
-- Lý do: Windows Phone là hệ điều hành đóng và quá khắt khe. Microsoft quy định cứng cấu hình phần cứng, nên cấu hình máy luôn khiêm tốn hơn đối thủ. Khi họ ra mắt HĐH Windows Phone 8, những chiếc máy Lumia cũ chạy WP7 lại không thể nâng cấp lên, do WP8 đã đổi hẳn kernel - là phần lõi của hệ điều hành. Điều này lập tức khiên người dùng phát rồ. Nó không khác gì bạn mua 1 chiếc Laptop chạy Wins7, sau đó có HĐH mới lại không thể nâng cấp, phải mua máy mới hoàn toàn. Doanh số bán máy Lumia tụt thê thảm.
+![nokia-lumia-720](/images/uploads/2014_6_11_201406111919027945_nokia-lumia-720.webp)
+
+- Năm 2010, Microsoft bỏ hẳn dự án WinMo, bắt tay với Nokia để triển khai hệ điều hành có tên gọi Windows Phone 7 (cách đặt tên tương tự với Windows 7, Windows 8...). Cùng năm, Stephen Elop từ Microsoft sang làm CEO Nokia. Tháng 2/2011, Elop ra bản memo "nền tảng đang cháy" (burning platform), khai tử Symbian lẫn MeeGo (MeeGo là hệ điều hành bắt tay với Linux để phát triển, nhưng cũng không đến đâu) và chọn Windows Phone cho dòng Lumia. 
+- Windows Phone là hệ điều hành đóng và quá khắt khe. Microsoft quy định cứng cấu hình phần cứng, nên cấu hình máy luôn khiêm tốn hơn đối thủ. Khi họ ra mắt HĐH Windows Phone 8, những chiếc máy Lumia cũ chạy WP7 lại không thể nâng cấp lên, do WP8 đã đổi hẳn kernel - là phần lõi của hệ điều hành. Điều này lập tức khiên người dùng phát rồ. Nó không khác gì bạn mua 1 chiếc Laptop chạy Wins7, sau đó có HĐH mới lại không thể nâng cấp, phải mua máy mới hoàn toàn. Doanh số bán máy Lumia tụt thê thảm.
 - Đã thế, đối thủ là Google còn bồi thêm đòn chí mạng khi nhất quyết không làm app cho Windows Phone. Google cho rằng không đáng để đầu tư. Người dùng Lumia muốn dùng YouTube, Maps, Gmail... thì phải chạy trên browser. Trong khi iPhone và các máy chạy Android khác đều có app chính chủ.
 - Kết quả là các nhà phát triển từ bỏ nền tảng. Hệ điều hành thì vẫn được đánh giá là mượt, nhưng kho ứng dụng nghèo nàn, thiếu cả những app phổ biến nhất. Kết quả tất yếu là những cái lắc đầu của người dùng.
 
 ## Bán mình và những năm tháng lay lắt
+
+![Nokia brand to be axed but not replaced by Microsoft Mobile | IT Pro](/images/uploads/qf2utlorsrrrhrwqywz5h8.webp)
 
 - Tháng 9/2013, Nokia chính thức bán mảng điện thoại cho Microsoft với giá khoảng 5,44 tỷ euro. Thương vụ hoàn tất vào tháng 4/2014.
 - Thử nghiệm cuối cùng trước khi về tay Microsoft, chính Nokia tung ra dòng Nokia X (2/2014): chạy Android nhưng custom giao diện giống Windows Phone, thay các dịch vụ của Google bằng của Microsoft (Bing, OneDrive, Skype...). Cấu hình yếu, trải nghiệm nửa vời. Tháng 7/2014, Microsoft khai tử Nokia X, kèm theo đợt cắt giảm 18.000 nhân sự, chủ yếu là của Nokia.
