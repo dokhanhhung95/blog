@@ -25,6 +25,8 @@ Hôm trước, tôi đã liệt kê những chiếc Nokia mà mình từng đư�
 
 ## iPhone và Android xuất hiện
 
+![Android 4.1 vs Windows Phone 8 vs iOS 6 | TechRadar](/images/uploads/eac365be4c239d09380b7b1f9484772e.webp)
+
 - Cùng thời gian này, iOS của Apple và Android của Google nổi lên như một hiện tượng thách thức gã khổng lồ Nokia. Nokia mạnh về phần cứng, camera, độ bền, mạng lưới phân phối, nhưng thua ở 2 thứ cực kỳ chí mạng: công nghệ cảm ứng và hệ sinh thái ứng dụng.
 - Symbian quá cũ, gồng mãi mới làm được cảm ứng, chính là con 5800 XpressMusic (2008). Màn cảm ứng điện trở lỗi lên lỗi xuống, phải đến N8 (2010, Symbian^3) mới có cảm ứng đa điểm, nhưng lúc đó đã muộn. Còn kho ứng dụng Ovi Store thì nghèo nàn, hơn nữa các developer cũng rất ngại làm cho Symbian vì khó tích hợp.
 - Ở thị trường Bắc Mỹ, Nokia cũng thua thiệt so với đối thủ vì cứng nhắc từ chối tùy biến máy (cài app nhà mạng, in logo) theo ý các nhà mạng Mỹ và lơ là chuẩn mạng CDMA. Ngược lại, Apple chơi ván bài cực cao tay: bắt tay độc quyền với AT&T nhưng ép ngược lại nhà mạng này phải giao toàn quyền kiểm soát trải nghiệm máy cho mình. Kết quả là Apple đánh trọn Bắc Mỹ và chiếm luôn niềm tin ở phân khúc cao cấp.
