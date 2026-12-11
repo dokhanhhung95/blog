@@ -12,7 +12,7 @@ draft: false
 archived: false
 ---
 
-Hôm trước, tôi đã liệt kê những chiếc Nokia mà mình từng được trải nghiệm. Nokia hồi đó có ở mọi nơi xung quanh chúng ta. Vậy mà chỉ sau vài năm kể từ lúc đó, không ai còn mặn mà với gã khổng lồ đến từ Phần Lan nữa. Vậy lý do gì dẫn đến việc sạch bóng điện thoại Nokia trên thị trường hiện nay? Để giải thích việc này, chúng ta cần tìm hiểu cách hoạt động của doanh nghiệp họ, và bối cảnh thị trường lúc đó.
+Hôm trước, tôi đã liệt kê những chiếc Nokia mà mình từng được trải nghiệm. Nokia hồi đó có ở mọi nơi xung quanh chúng ta. Vậy mà chỉ sau vài năm, không ai còn mặn mà với gã khổng lồ đến từ Phần Lan nữa. Vậy lý do gì dẫn đến việc sạch bóng điện thoại Nokia trên thị trường hiện nay? Để giải thích việc này, chúng ta cần tìm hiểu cách hoạt động của doanh nghiệp họ, và bối cảnh thị trường lúc đó.
 
 ## Symbian
 
