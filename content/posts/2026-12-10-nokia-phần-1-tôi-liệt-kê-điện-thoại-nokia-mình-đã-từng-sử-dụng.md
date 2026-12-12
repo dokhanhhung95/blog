@@ -34,7 +34,7 @@ Máy của bạn cho mượn dùng thử một tuần. Không có kỷ niệm g�
 
 ![NOKIA 2700](/images/uploads/51138882748817dc25cbb7b54645f5bf.jpg_960x960q80.jpg_.webp)
 
-2700 bản Jet Black là chiếc điện thoại **đầu tiên tôi thực sự sở hữu**. Lên lớp 10 mẹ mua cho, giá 1,7 triệu, năm 2010.
+2700 bản Jet Black là chiếc điện thoại đầu tiên tôi​ sở hữu. Lên lớp 10 mẹ mua cho, giá 1,7 triệu, năm 2010.
 
 Cùng nó chinh chiến không biết bao nhiêu game, đặc biệt là Mobi Army. Truyện kiếm hiệp Kim Dung tôi cũng đọc trên vnthuquan bằng chính nó. Một phần của tuổi học trò, vô cùng respect nó.
 
@@ -100,10 +100,8 @@ Cái này hình như của Tùng nhãn. Trông nó như máy chơi game, ngầu 
 
 ***
 
-## Nokia đã từng phổ biến đến thế
+## Nokia đã từng phổ biến đến thế​
 
-Đấy, sở hữu có 1 con mà đc dùng tận 10 con khác. Còn lại toàn dùng ké, đi mượn, cầm thử. Điều đó chứng minh Nokia đã từng kinh khủng đến mức nào.
+...Rồi chẳng biết từ bao giờ, điện thoại Nokia lặng lẽ biến mất khỏi túi quần của tất cả mọi người. Bạn có nhớ Nokia biến mất từ bao giờ, và bởi lý do nào không?
 
-Rồi chẳng biết từ bao giờ, điện thoại Nokia lặng lẽ biến mất khỏi túi quần của tất cả mọi người. Bạn có nhớ Nokia biến mất từ bao giờ, và bằng cách nào không?
-
-_Đọc tiếp: [Phần 2: Nhà vua bị phế truất](/2026/12/11/nokia-phần-2-nhà-vua-bị-phế-truất/)_
+_Đọc tiếp:_ _[Phần 2: Nhà vua bị phế truất](/2026/12/11/nokia-phần-2-nhà-vua-bị-phế-truất/)_
