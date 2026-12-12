@@ -106,4 +106,4 @@ Cái này hình như của Tùng nhãn. Trông nó như máy chơi game, ngầu 
 
 Rồi chẳng biết từ bao giờ, điện thoại Nokia lặng lẽ biến mất khỏi túi quần của tất cả mọi người. Bạn có nhớ Nokia biến mất từ bao giờ, và bằng cách nào không?
 
-_Đón đọc Phần 2: Nhà vua bị phế truất._
+_Đọc tiếp: [Phần 2: Nhà vua bị phế truất](/2026/12/11/nokia-phần-2-nhà-vua-bị-phế-truất/)_

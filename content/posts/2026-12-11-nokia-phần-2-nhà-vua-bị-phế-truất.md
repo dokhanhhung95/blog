@@ -61,3 +61,5 @@ Ghi chú: Windows Phone (hay WP viết tắt) là tôi đang nói đến hệ đ
 - Phần cứng dù có tốt đến mấy, nếu không xây dựng được hệ sinh thái đủ tốt, người dùng cũng sẽ không lựa chọn, và nhà phát triển cũng không ưu tiên.
 
 Bạn có thắc mắc giống tôi là Công ty Nokia năm 2026 đang như thế nào không? Câu trả lời tôi sẽ cập nhật ở bài viết sau.
+
+_Nếu bạn chưa đọc: [Phần 1: Tôi liệt kê điện thoại Nokia mình đã từng sử dụng](/2026/12/10/nokia-phần-1-tôi-liệt-kê-điện-thoại-nokia-mình-đã-từng-sử-dụng/)_
