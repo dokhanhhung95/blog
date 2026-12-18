@@ -65,7 +65,7 @@ Khi mục tiêu tối thượng là tái hiện thế giới thực, thì chính
 
 Vì thế, mặc cho kỹ thuật tả thực đã giúp GTA VI thống trị hàng loạt hạng mục khác, thì ở Best Art Direction, nó lại chạm phải một tấm trần: quá xuất sắc trong việc mô phỏng hiện thực, nhưng lại thiếu đi sự phá cách và tự do sáng tạo về mặt nghệ thuật. Và đó chính là khoảng trống để Link cùng Zelda bước vào và tỏa sáng.
 
-### The Legend of Zelda: Ocarina of Time Remake - Bức tranh cổ tích
+# The Legend of Zelda: Ocarina of Time Remake - Bức tranh cổ tích
 
 Nếu Rockstar làm phim bom tấn, thì Nintendo kể chuyện cổ tích. Truyện cổ tích không bị ràng buộc bởi hiện thực. Chính vì không bị hiện thực níu chân, Ocarina of Time chạm đến cả ba từ khóa đắt giá nhất của hạng mục, là: **creative**, **artistic design**, và **animation**.
 
