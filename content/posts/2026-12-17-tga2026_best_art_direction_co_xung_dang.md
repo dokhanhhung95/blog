@@ -49,15 +49,15 @@ Tạm dịch: Dành cho thành tựu sáng tạo và/hoặc kỹ thuật xuất 
 
 Câu định nghĩa cụt lủn của The Game Awards cài cắm tới ba lớp ý nghĩa rất rõ ràng:
 
-- **"Creative and/or technical" (Sáng tạo và/hoặc kỹ thuật):** TGA cố tình dùng cụm "và/hoặc". Điều này có nghĩa là sức mạnh công nghệ (technical) được ghi nhận, nhưng nó không phải điều kiện bắt buộc, và càng không phải thước đo duy nhất. Một tựa game có thể thắng bằng kỳ quan kỹ thuật, bằng tư duy sáng tạo thuần túy, hoặc bằng sự giao thoa của cả hai.
-- **"Artistic design" (Thiết kế nghệ thuật):** Hãy chú ý từ design, chứ không phải graphics. Hạng mục này không hỏi "cái cây kia có bao nhiêu đa giác" hay "mặt nước phản chiếu thật đến mức nào", mà hỏi "tại sao thế giới này lại được tạo hình, phối màu và đánh sáng theo cách đó?"
-- **"Animation" (Hoạt họa):** Không chỉ 
+- **"Creative and/or technical" (Sáng tạo và/hoặc kỹ thuật):** TGA cố tình dùng cụm "và/hoặc". Điều này có nghĩa là sức mạnh công nghệ (technical) được ghi nhận, nhưng nó không phải điều kiện bắt buộc. Một tựa game có thể thắng bằng kỳ quan kỹ thuật, bằng tư duy sáng tạo thuần túy, hoặc bằng sự giao thoa của cả hai.
+- **"Artistic design" (Thiết kế nghệ thuật):** Hãy chú ý từ design, chứ không phải graphics. Hạng mục này không hỏi "thế giới game thật đến mức nào?" mà hỏi "tại sao thế giới này lại được tạo hình, phối màu và đánh sáng như thế này?"
+- **"Animation" (Hoạt họa):** Không chỉ đánh giá một bức tranh tĩnh, hạng mục này còn xem xét kỹ lưỡng đến từng chuyển động của mỗi element trong game. 
 
-Đặt GTA VI vào đúng hệ quy chiếu, hóa ra vũ khí mạnh nhất của Rockstar lại không hẳn là lợi thế tuyệt đối ở hạng mục này.
+Đặt GTA VI vào đúng hệ quy chiếu, Rockstar lại không hẳn là có lợi thế ở hạng mục này.
 
 ### Grand Thief Auto VI - Kỳ quan công nghệ
 
-Không thể phủ nhận GTA VI là một kỳ quan công nghệ. Từ mật độ NPC, ánh sáng phản chiếu trên mặt đường nhựa sau cơn mưa ở Vice City, cho đến từng giọt mồ hôi hay nếp nhăn trên khuôn mặt Lucia, Rockstar đã đẩy giới hạn của đồ họa tả thực lên một tầm cao chưa từng có. Ở vế **technical (kỹ thuật)**, GTA VI vô đối.
+GTA VI là một kỳ quan công nghệ. Từ mật độ NPC, ánh sáng phản chiếu trên mặt đường nhựa sau cơn mưa ở Vice City, cho đến từng giọt mồ hôi hay nếp nhăn trên khuôn mặt Lucia, Rockstar đã đẩy giới hạn của đồ họa tả thực lên một tầm cao chưa từng có. Ở vế **technical (kỹ thuật)**, GTA VI vô đối.
 
 <figure><img src="/images/uploads/gta-6-realism-is-insane-v0-i1nkg6g5ir3i1.webp" alt="GTA 6 realism is insane : r/VirtualPhotographers"><figcaption>Trông khác gì ảnh instagram</figcaption></figure>
 
