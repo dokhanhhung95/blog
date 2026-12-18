@@ -17,9 +17,9 @@ archived: false
 
 The Game Awards 2026 là đêm của Grand Theft Auto VI: 8 chiến thắng từ 9 đề cử, cộng thêm giải Players’ Voice do chính game thủ bầu chọn.
 
-Không quá ngạc nhiên khi cái tên Rockstar Games được xướng lên hết lần này tới lần khác: Game Direction, Narrative, Score & Music, Audio Design, Action/Adventure. Manni L. Perez thắng Best Performance với vai Lucia. Và giải thưởng tối thượng: Game of the Year. Đây là thành quả xứng đáng cho một thập kỷ chờ đợi. Kịch bản, âm nhạc, diễn xuất, cách dàn dựng một thế giới sống động đến từng góc phố: ở hạng mục nào, GTA VI cũng là ứng cử viên xuất sắc.
+Không quá ngạc nhiên khi cái tên Rockstar Games được xướng lên hết lần này tới lần khác: Game Direction, Narrative, Score & Music, Audio Design, Action/Adventure, Best Performance, và giải thưởng tối thượng: Game of the Year 2026. Đây là thành quả xứng đáng cho hơn một thập kỷ chờ đợi. Kịch bản, âm nhạc, diễn xuất, cách dàn dựng một thế giới sống động đến từng góc phố. Ở hạng mục nào, GTA VI cũng là ứng cử viên xuất sắc.
 
-Chỉ duy nhất một hạng mục, Jason và các cộng sự phải chịu thua. Đó là đề cử Best Art Direction, chiếc cúp thuộc về The Legend of Zelda: Ocarina of Time Remake. Đây là lần đầu tiên Nintendo thắng hạng mục này, kể từ khi nó xuất hiện năm 2015.![GTA VI vs. The Legend of Zelda: Ocarina of Time: An epic face-off - IG News](/images/uploads/gta-vi-vs-the-legend-of-zelda-ocarina-of-time-an-epic-face-off-cover6aa95307d3de7.webp)
+Chỉ duy nhất một hạng mục, Jason và các cộng sự phải chịu thua. Đó là ở đề cử Best Art Direction, khi chiếc cúp thuộc về The Legend of Zelda: Ocarina of Time Remake. Đây là lần đầu tiên Nintendo thắng hạng mục này, kể từ khi nó xuất hiện năm 2015.![GTA VI vs. The Legend of Zelda: Ocarina of Time: An epic face-off - IG News](/images/uploads/gta-vi-vs-the-legend-of-zelda-ocarina-of-time-an-epic-face-off-cover6aa95307d3de7.webp)
 
 Vì sao game chân thực nhất năm lại có định hướng nghệ thuật không bằng một game “trẻ con”, “tạo hình nhân vật như mấy con rối”? Và liệu đây có thực sự là giải tình thương dành cho Nintendo? Trong bài này, tôi sẽ xét lại các tiêu chí của hạng mục Best Art Direction của TGA.
 
